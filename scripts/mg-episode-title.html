@@ -1,0 +1,133 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      .wrap {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 64px 76px;
+        box-sizing: border-box;
+        pointer-events: none;
+        font-family: 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif;
+      }
+      .kicker {
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        paint-order: stroke fill;
+      }
+      .headline {
+        margin-top: 10px;
+        font-size: 60px;
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        paint-order: stroke fill;
+      }
+      .sub {
+        margin-top: 12px;
+        font-size: 26px;
+        font-weight: 600;
+        paint-order: stroke fill;
+      }
+      .wrap[data-theme='light-on-dark'] .kicker {
+        color: #fcd34d;
+        -webkit-text-stroke: 4px rgba(12, 10, 9, 0.9);
+        text-shadow: 0 2px 16px rgba(0, 0, 0, 0.85);
+      }
+      .wrap[data-theme='light-on-dark'] .headline {
+        color: #fafaf9;
+        -webkit-text-stroke: 6px rgba(12, 10, 9, 0.9);
+        text-shadow: 0 4px 24px rgba(0, 0, 0, 0.9);
+      }
+      .wrap[data-theme='light-on-dark'] .sub {
+        color: #f5f5f4;
+        -webkit-text-stroke: 4px rgba(12, 10, 9, 0.9);
+        text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+      }
+      .wrap[data-theme='dark-ink'] .kicker {
+        color: #9b2c2c;
+        -webkit-text-stroke: 3.5px rgba(245, 244, 240, 0.95);
+        text-shadow: none;
+      }
+      .wrap[data-theme='dark-ink'] .headline {
+        color: #1c1917;
+        -webkit-text-stroke: 5.5px rgba(245, 244, 240, 0.95);
+        text-shadow: none;
+      }
+      .wrap[data-theme='dark-ink'] .sub {
+        color: #44403c;
+        -webkit-text-stroke: 3.5px rgba(245, 244, 240, 0.95);
+        text-shadow: none;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      function easeOutCubic(x) {
+        const c = Math.max(0, Math.min(1, x))
+        return 1 - Math.pow(1 - c, 3)
+      }
+      function easeInCubic(x) {
+        const c = Math.max(0, Math.min(1, x))
+        return c * c * c
+      }
+      export default function mount({ root, props, timeline }) {
+        root.innerHTML = `
+          <div class="wrap" data-theme="light-on-dark">
+            <div class="kicker"></div>
+            <div class="headline"></div>
+            <div class="sub"></div>
+          </div>
+        `
+        const wrap = root.querySelector('.wrap')
+        const kickerEl = root.querySelector('.kicker')
+        const headlineEl = root.querySelector('.headline')
+        const subEl = root.querySelector('.sub')
+
+        function applyProps(p) {
+          const theme = p && p.theme === 'dark-ink' ? 'dark-ink' : 'light-on-dark'
+          wrap.setAttribute('data-theme', theme)
+          kickerEl.textContent = (p && p.kicker) || 'ICONIC SPACES · EP.01'
+          headlineEl.textContent = (p && p.headline) || '流水别墅 · FALLINGWATER'
+          subEl.textContent = (p && p.sub) || 'Frank Lloyd Wright · 1935 · Bear Run'
+        }
+        applyProps(props)
+
+        const totalSec = (timeline && timeline.durationInSeconds) || 6
+
+        return {
+          update({ props: nextProps }) {
+            applyProps(nextProps)
+          },
+          render({ timeSeconds }) {
+            const enterK = easeOutCubic(timeSeconds / 0.55)
+            const enterH = easeOutCubic((timeSeconds - 0.1) / 0.6)
+            const enterS = easeOutCubic((timeSeconds - 0.2) / 0.65)
+            const exitStart = Math.max(1.2, totalSec - 0.45)
+            const exit = timeSeconds > exitStart ? 1 - easeInCubic((timeSeconds - exitStart) / 0.45) : 1
+
+            kickerEl.style.opacity = String(enterK * exit)
+            kickerEl.style.transform = `translate3d(0, ${(1 - enterK) * 18}px, 0)`
+
+            headlineEl.style.opacity = String(enterH * exit)
+            headlineEl.style.transform = `translate3d(0, ${(1 - enterH) * 24}px, 0)`
+
+            subEl.style.opacity = String(enterS * exit)
+            subEl.style.transform = `translate3d(0, ${(1 - enterS) * 20}px, 0)`
+
+            wrap.style.filter = `blur(${(1 - enterH) * 4}px)`
+          },
+          dispose() {
+            root.innerHTML = ''
+          },
+        }
+      }
+    </script>
+  </body>
+</html>
