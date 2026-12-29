@@ -2,11 +2,11 @@ import type { AiRenderAsset, CameraStopId, CameraStopSpec, EpisodeSummary, Seaso
 
 export const AUTHOR_CONTACTS = {
   xHandle: '@ZzgTylor',
-  xUrl: ['https:', '', 'x.com', 'ZzgTylor'].join('/'),
+  xUrl: 'https://x.com/ZzgTylor',
   email: 'fiee973939@gmail.com',
   phoneDisplay: '+1 (646) 801-5872',
-  whatsappUrl: ['https:', '', 'wa.me', '16468015872'].join('/'),
-  githubProfileUrl: ['https:', '', 'github.com', 'zzgtylor'].join('/'),
+  whatsappUrl: 'https://wa.me/16468015872',
+  githubProfileUrl: 'https://github.com/zzgtylor',
 } as const
 
 export const CAMERA_STOP_ORDER: readonly CameraStopId[] = [

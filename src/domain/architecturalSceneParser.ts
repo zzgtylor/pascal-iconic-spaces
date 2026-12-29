@@ -204,9 +204,20 @@ export function parseArchitecturalScene(raw: unknown): ParsedArchitecturalScene 
     }
   }
 
+function isPointInsidePolygon(px: number, pz: number, polygon: Array<[number, number]>): boolean {
+  let inside = false
+  for (let i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
+    const [xi, zi] = polygon[i]
+    const [xj, zj] = polygon[j]
+    const intersects = zi > pz !== zj > pz && px < ((xj - xi) * (pz - zi)) / (zj - zi) + xi
+    if (intersects) inside = !inside
+  }
+  return inside
+}
+
   const floorOpeningsByLevel = new Map<ParsedLevelInfo['code'], Array<Array<[number, number]>>>()
   for (const node of allNodes) {
-    if (node.type === 'floor-opening') {
+    if (node.type === 'floor-opening' && node.drawnOn === 'floor' && node.source === 'stair') {
       const lvl = findNodeLevel(node)
       const poly = Array.isArray(node.polygon)
         ? (node.polygon as Array<[number, number]>)
@@ -270,17 +281,13 @@ export function parseArchitecturalScene(raw: unknown): ParsedArchitecturalScene 
         | { finish?: { properties?: { color?: string } } }
         | undefined
       const finishColor = floorObj?.finish?.properties?.color
-      const holes =
-        lvl.code === 'L1' && lower.includes('great room')
-          ? [
-              [
-                [2.52, -2.35],
-                [3.88, -2.35],
-                [3.88, 0.15],
-                [2.52, 0.15],
-              ] as Array<[number, number]>,
-            ]
-          : []
+      const normalizedPoly: Array<[number, number]> = poly.map(([x, z]) => [Number(x), Number(z)])
+      const candidateOpenings = floorOpeningsByLevel.get(lvl.code) ?? []
+      const holes = candidateOpenings.filter((holePoly) => {
+        const cx = holePoly.reduce((s, p) => s + p[0], 0) / holePoly.length
+        const cz = holePoly.reduce((s, p) => s + p[1], 0) / holePoly.length
+        return isPointInsidePolygon(cx, cz, normalizedPoly)
+      })
       slabs.push({
         id: String(node.id),
         name,

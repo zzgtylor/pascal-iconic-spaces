@@ -84,7 +84,6 @@ async function main() {
       deviceScaleFactor: 1,
     })
     const page = await context.newPage()
-    await page.addStyleTag({ content: 'button { display: none !important; }' }).catch(() => {})
 
     await page.goto('http://127.0.0.1:4188/?kiosk=1&style=whitebox&stop=waterfallHero', {
       waitUntil: 'networkidle',
