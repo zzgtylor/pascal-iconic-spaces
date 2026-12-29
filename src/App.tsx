@@ -193,28 +193,43 @@ export function App() {
     )
   }, [season])
 
-  const selectStop = useCallback((stopId: CameraStopId) => {
-    setTourPlaying(false)
-    setCameraStop(stopId)
-    const spec = FALLINGWATER_CAMERA_STOPS[stopId]
-    setFloorFilter(spec.recommendedFloorFilter ?? 'all')
-    if (stopId !== 'bridgeAerial') {
+  const syncViewToRender = useCallback(
+    (renderAsset: (typeof FALLINGWATER_AI_RENDERS)[number]) => {
+      const stopSpec = FALLINGWATER_CAMERA_STOPS[renderAsset.cameraStop]
+      setCameraStop(renderAsset.cameraStop)
+      setFloorFilter(stopSpec.recommendedFloorFilter ?? 'all')
       setExplodeFactor(0)
-    }
-  }, [])
+    },
+    []
+  )
+
+  const selectStop = useCallback(
+    (stopId: CameraStopId) => {
+      setTourPlaying(false)
+      if (splitCompare && stopId !== activeRender.cameraStop) {
+        setSplitCompare(false)
+      }
+      setCameraStop(stopId)
+      const spec = FALLINGWATER_CAMERA_STOPS[stopId]
+      setFloorFilter(spec.recommendedFloorFilter ?? 'all')
+      if (stopId !== 'bridgeAerial') {
+        setExplodeFactor(0)
+      }
+    },
+    [splitCompare, activeRender.cameraStop]
+  )
 
   const toggleSplitCompare = useCallback(() => {
     if (splitCompare) {
       setSplitCompare(false)
     } else {
       setTourPlaying(false)
-      setFloorFilter('all')
-      setExplodeFactor(0)
-      setCameraStop(activeRender.cameraStop)
+      setVisualStyle('architectural')
+      syncViewToRender(activeRender)
       setSplitPct(48)
       setSplitCompare(true)
     }
-  }, [splitCompare, activeRender.cameraStop])
+  }, [splitCompare, activeRender, syncViewToRender])
 
   if (loadError) {
     return (
@@ -417,6 +432,12 @@ export function App() {
                       onClick={() => {
                         setVisualStyle('architectural')
                         setSeason(sId)
+                        if (splitCompare) {
+                          const nextRender =
+                            FALLINGWATER_AI_RENDERS.find((r) => r.season === sId) ??
+                            FALLINGWATER_AI_RENDERS[0]
+                          syncViewToRender(nextRender)
+                        }
                       }}
                       className={`cursor-pointer rounded-xl px-2.5 py-1 text-xs font-medium transition ${
                         active

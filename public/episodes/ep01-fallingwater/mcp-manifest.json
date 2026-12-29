@@ -3,9 +3,9 @@
   "titleZh": "EP.01 · 弗兰克·劳埃德·赖特《流水别墅》Fallingwater (1935)",
   "titleEn": "EP.01 · Frank Lloyd Wright Fallingwater (1935, Bear Run)",
   "generator": "@pascal-app/cli v1.1.6 MCP stdio JSON-RPC 2.0",
-  "generatedAtIso": "2026-12-29T20:04:06.873Z",
-  "toolCallCount": 75,
-  "nodeCount": 127,
+  "generatedAtIso": "2026-12-29T20:38:53.463Z",
+  "toolCallCount": 74,
+  "nodeCount": 126,
   "nodeTypeCounts": {
     "site": 1,
     "building": 1,
@@ -21,14 +21,14 @@
     "door": 6,
     "window": 19,
     "ceiling": 5,
-    "floor-opening": 6,
+    "floor-opening": 5,
     "roof": 1,
     "roof-segment": 3
   },
   "levels": [
     {
       "code": "L0",
-      "id": "level_8sw9o791przjsvdm",
+      "id": "level_ia77wigae6bs4fc4",
       "elevationM": -3.4,
       "heightM": 3.4,
       "titleZh": "溪流瀑布与悬挑斜撑层",
@@ -36,24 +36,24 @@
     },
     {
       "code": "L1",
-      "id": "level_gdl1y61aefgoz7pt",
+      "id": "level_anrra784ls7tb1d0",
       "elevationM": 0,
-      "heightM": 3.1,
+      "heightM": 3,
       "titleZh": "起居大厅、原生岩石壁炉与东西悬挑露台",
       "titleEn": "Great Room, Boulder Hearth & East-West Cantilevers"
     },
     {
       "code": "L2",
-      "id": "level_hdtduwaqa6lz5rto",
-      "elevationM": 3.1,
+      "id": "level_omnlts7tz2aollwf",
+      "elevationM": 3,
       "heightM": 2.85,
       "titleZh": "主卧套房与南向十字交错大悬挑",
       "titleEn": "Master Suite & South Cross-Axis Cantilever"
     },
     {
       "code": "L3",
-      "id": "level_gforgy684g5f0slc",
-      "elevationM": 5.95,
+      "id": "level_79ncc3nfpalf4s34",
+      "elevationM": 5.85,
       "heightM": 2.75,
       "titleZh": "三层书房长廊与砂岩壁炉塔楼",
       "titleEn": "Study Gallery & Sandstone Chimney Tower"
@@ -92,11 +92,11 @@
         "message": "No room of the scene has skirting: Fallingwater Great Room & Boulder Hearth, West Living Cantilever Terrace, Bear Run Stone Entry Bridge, Master Bedroom Suite & Dressing Hall, Edgar Jr. Third-Floor Study & Gallery (5) show bare wall bases. Skirting is the skirting field of the wall: set it on the walls of these rooms, or keep the bare bases if they are intended.",
         "severity": "warning",
         "nodeIds": [
-          "zone_2ak876iul2h2v8x3",
-          "zone_7e8lg574z3cwxuzg",
-          "zone_bcl6a03kxixvt8xl",
-          "zone_h7l1mhya2udue93q",
-          "zone_xfnxtt581vmy2lkp"
+          "zone_g4s7hvw76sjsy2cl",
+          "zone_2m6rhlryy6bb4ne8",
+          "zone_0wiv8f05kv9s78hv",
+          "zone_7xgz5i90wkvjyje6",
+          "zone_lp6zaktt3td19oxo"
         ]
       }
     ]
@@ -105,207 +105,223 @@
   "toolCalls": [
     {
       "tool": "create_project",
-      "durationMs": 17
-    },
-    {
-      "tool": "clear_scene",
-      "durationMs": 13
-    },
-    {
-      "tool": "list_levels",
-      "durationMs": 5
-    },
-    {
-      "tool": "add_level",
-      "durationMs": 20
-    },
-    {
-      "tool": "add_level",
-      "durationMs": 6
-    },
-    {
-      "tool": "add_level",
-      "durationMs": 7
-    },
-    {
-      "tool": "list_levels",
-      "durationMs": 4
-    },
-    {
-      "tool": "get_scene",
-      "durationMs": 6
-    },
-    {
-      "tool": "apply_patch",
-      "durationMs": 12
-    },
-    {
-      "tool": "design_brief",
-      "durationMs": 9
-    },
-    {
-      "tool": "validate_design",
-      "durationMs": 20
-    },
-    {
-      "tool": "validate_design",
-      "durationMs": 9
-    },
-    {
-      "tool": "validate_design",
-      "durationMs": 10
-    },
-    {
-      "tool": "validate_design",
-      "durationMs": 10
-    },
-    {
-      "tool": "validate_design",
-      "durationMs": 6
-    },
-    {
-      "tool": "validate_design",
-      "durationMs": 6
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 61
-    },
-    {
-      "tool": "add_column",
-      "durationMs": 15
-    },
-    {
-      "tool": "add_column",
-      "durationMs": 6
-    },
-    {
-      "tool": "add_column",
-      "durationMs": 7
-    },
-    {
-      "tool": "add_column",
-      "durationMs": 5
-    },
-    {
-      "tool": "create_stair",
-      "durationMs": 17
-    },
-    {
-      "tool": "place_design",
-      "durationMs": 18
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 116
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 121
-    },
-    {
-      "tool": "add_corner_window",
-      "durationMs": 28
-    },
-    {
-      "tool": "add_corner_window",
-      "durationMs": 24
-    },
-    {
-      "tool": "cut_floor_opening",
-      "durationMs": 50
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 51
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 58
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 54
-    },
-    {
-      "tool": "create_stair",
-      "durationMs": 66
-    },
-    {
-      "tool": "place_design",
       "durationMs": 19
     },
     {
-      "tool": "place_design",
-      "durationMs": 18
-    },
-    {
-      "tool": "place_design",
-      "durationMs": 22
-    },
-    {
-      "tool": "place_design",
-      "durationMs": 23
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 122
-    },
-    {
-      "tool": "add_corner_window",
-      "durationMs": 15
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 66
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 83
-    },
-    {
-      "tool": "place_design",
-      "durationMs": 18
-    },
-    {
-      "tool": "create_stair",
-      "durationMs": 132
-    },
-    {
-      "tool": "place_design",
-      "durationMs": 84
-    },
-    {
-      "tool": "place_design",
-      "durationMs": 279
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 206
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 153
-    },
-    {
-      "tool": "add_corner_window",
-      "durationMs": 26
-    },
-    {
-      "tool": "create_room",
-      "durationMs": 116
-    },
-    {
-      "tool": "create_roof",
-      "durationMs": 119
-    },
-    {
-      "tool": "get_scene",
+      "tool": "clear_scene",
       "durationMs": 14
     },
     {
+      "tool": "list_levels",
+      "durationMs": 5
+    },
+    {
+      "tool": "add_level",
+      "durationMs": 18
+    },
+    {
+      "tool": "add_level",
+      "durationMs": 5
+    },
+    {
+      "tool": "add_level",
+      "durationMs": 5
+    },
+    {
+      "tool": "list_levels",
+      "durationMs": 3
+    },
+    {
+      "tool": "get_scene",
+      "durationMs": 4
+    },
+    {
+      "tool": "apply_patch",
+      "durationMs": 9
+    },
+    {
+      "tool": "design_brief",
+      "durationMs": 7
+    },
+    {
+      "tool": "validate_design",
+      "durationMs": 11
+    },
+    {
+      "tool": "validate_design",
+      "durationMs": 4
+    },
+    {
+      "tool": "validate_design",
+      "durationMs": 5
+    },
+    {
+      "tool": "validate_design",
+      "durationMs": 8
+    },
+    {
+      "tool": "validate_design",
+      "durationMs": 3
+    },
+    {
+      "tool": "validate_design",
+      "durationMs": 4
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 31
+    },
+    {
+      "tool": "add_column",
+      "durationMs": 9
+    },
+    {
+      "tool": "add_column",
+      "durationMs": 3
+    },
+    {
+      "tool": "add_column",
+      "durationMs": 3
+    },
+    {
+      "tool": "add_column",
+      "durationMs": 4
+    },
+    {
+      "tool": "create_stair",
+      "durationMs": 13
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 14
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 74
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 75
+    },
+    {
+      "tool": "add_corner_window",
+      "durationMs": 16
+    },
+    {
+      "tool": "add_corner_window",
+      "durationMs": 16
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 34
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 27
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 30
+    },
+    {
+      "tool": "create_stair",
+      "durationMs": 52
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 10
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 12
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 10
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 12
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 72
+    },
+    {
+      "tool": "add_corner_window",
+      "durationMs": 9
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 41
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 42
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 9
+    },
+    {
+      "tool": "create_stair",
+      "durationMs": 60
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 8
+    },
+    {
+      "tool": "place_design",
+      "durationMs": 6
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 60
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 130
+    },
+    {
+      "tool": "add_corner_window",
+      "durationMs": 18
+    },
+    {
+      "tool": "create_room",
+      "durationMs": 67
+    },
+    {
+      "tool": "create_roof",
+      "durationMs": 67
+    },
+    {
+      "tool": "get_scene",
+      "durationMs": 6
+    },
+    {
       "tool": "paint",
-      "durationMs": 58
+      "durationMs": 27
+    },
+    {
+      "tool": "paint",
+      "durationMs": 18
+    },
+    {
+      "tool": "paint",
+      "durationMs": 6
+    },
+    {
+      "tool": "paint",
+      "durationMs": 8
+    },
+    {
+      "tool": "paint",
+      "durationMs": 16
+    },
+    {
+      "tool": "paint",
+      "durationMs": 40
     },
     {
       "tool": "paint",
@@ -313,27 +329,27 @@
     },
     {
       "tool": "paint",
-      "durationMs": 12
+      "durationMs": 42
     },
     {
-      "tool": "paint",
-      "durationMs": 14
+      "tool": "set_zone_intent",
+      "durationMs": 19
     },
     {
-      "tool": "paint",
-      "durationMs": 31
+      "tool": "set_zone_intent",
+      "durationMs": 29
     },
     {
-      "tool": "paint",
-      "durationMs": 61
+      "tool": "set_zone_intent",
+      "durationMs": 29
     },
     {
-      "tool": "paint",
-      "durationMs": 69
+      "tool": "set_zone_intent",
+      "durationMs": 27
     },
     {
-      "tool": "paint",
-      "durationMs": 71
+      "tool": "set_zone_intent",
+      "durationMs": 24
     },
     {
       "tool": "set_zone_intent",
@@ -341,67 +357,47 @@
     },
     {
       "tool": "set_zone_intent",
-      "durationMs": 61
+      "durationMs": 26
     },
     {
       "tool": "set_zone_intent",
-      "durationMs": 60
+      "durationMs": 26
     },
     {
       "tool": "set_zone_intent",
-      "durationMs": 48
+      "durationMs": 23
     },
     {
       "tool": "set_zone_intent",
-      "durationMs": 41
+      "durationMs": 25
     },
     {
       "tool": "set_zone_intent",
-      "durationMs": 50
+      "durationMs": 30
     },
     {
       "tool": "set_zone_intent",
-      "durationMs": 41
-    },
-    {
-      "tool": "set_zone_intent",
-      "durationMs": 39
-    },
-    {
-      "tool": "set_zone_intent",
-      "durationMs": 41
-    },
-    {
-      "tool": "set_zone_intent",
-      "durationMs": 50
-    },
-    {
-      "tool": "set_zone_intent",
-      "durationMs": 53
-    },
-    {
-      "tool": "set_zone_intent",
-      "durationMs": 51
+      "durationMs": 25
     },
     {
       "tool": "verify_scene",
-      "durationMs": 146
+      "durationMs": 77
     },
     {
       "tool": "check_collisions",
-      "durationMs": 11
+      "durationMs": 6
     },
     {
       "tool": "export_json",
-      "durationMs": 17
+      "durationMs": 11
     },
     {
       "tool": "list_scenes",
-      "durationMs": 15
+      "durationMs": 21
     },
     {
       "tool": "save_scene",
-      "durationMs": 29
+      "durationMs": 13
     }
   ]
 }

@@ -743,29 +743,26 @@ export function FallingwaterCanvas3D({
 
               {scene.proceduralNodes
                 .filter((pn) => pn.levelCode === lvlCode)
-                .map((pn) => {
-                  const rotOffset = pn.name.includes('Hearth') ? Math.PI : 0
-                  return (
-                    <group
-                      key={pn.id}
-                      position={[
-                        pn.position[0],
-                        pn.elevationY + pn.position[1],
-                        pn.position[2],
-                      ]}
-                      rotation={[0, pn.rotationY + rotOffset, 0]}
-                    >
-                      {pn.meshes.map((m) => (
-                        <ProceduralItemMesh
-                          key={m.key}
-                          mesh={m}
-                          whitebox={whitebox}
-                          waterColor={mood.waterColor}
-                        />
-                      ))}
-                    </group>
-                  )
-                })}
+                .map((pn) => (
+                  <group
+                    key={pn.id}
+                    position={[
+                      pn.position[0],
+                      pn.elevationY + pn.position[1],
+                      pn.position[2],
+                    ]}
+                    rotation={[0, pn.rotationY, 0]}
+                  >
+                    {pn.meshes.map((m) => (
+                      <ProceduralItemMesh
+                        key={m.key}
+                        mesh={m}
+                        whitebox={whitebox}
+                        waterColor={mood.waterColor}
+                      />
+                    ))}
+                  </group>
+                ))}
 
               {lvlCode === 'L0' && <AnimatedWaterfallParticles whitebox={whitebox} />}
             </group>

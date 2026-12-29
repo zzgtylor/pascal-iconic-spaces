@@ -1,8 +1,8 @@
 {
   "nodes": {
-    "site_dsfjjlgkva3atysb": {
+    "site_rgslx1evl5i6dhpr": {
       "object": "node",
-      "id": "site_dsfjjlgkva3atysb",
+      "id": "site_rgslx1evl5i6dhpr",
       "type": "site",
       "parentId": null,
       "visible": true,
@@ -29,22 +29,22 @@
         ]
       },
       "children": [
-        "building_d7ek6km8bnd1kkdu"
+        "building_c1014w5kcwq9605s"
       ]
     },
-    "building_d7ek6km8bnd1kkdu": {
+    "building_c1014w5kcwq9605s": {
       "object": "node",
-      "id": "building_d7ek6km8bnd1kkdu",
+      "id": "building_c1014w5kcwq9605s",
       "type": "building",
-      "parentId": "site_dsfjjlgkva3atysb",
+      "parentId": "site_rgslx1evl5i6dhpr",
       "visible": true,
       "metadata": {},
       "children": [
-        "level_gdl1y61aefgoz7pt",
-        "level_8sw9o791przjsvdm",
-        "level_hdtduwaqa6lz5rto",
-        "level_gforgy684g5f0slc",
-        "level_ramppfrtq7h9l97l"
+        "level_anrra784ls7tb1d0",
+        "level_ia77wigae6bs4fc4",
+        "level_omnlts7tz2aollwf",
+        "level_79ncc3nfpalf4s34",
+        "level_ya4bfyivbd4mhr07"
       ],
       "position": [
         0,
@@ -57,155 +57,154 @@
         0
       ]
     },
-    "level_gdl1y61aefgoz7pt": {
+    "level_anrra784ls7tb1d0": {
       "object": "node",
-      "id": "level_gdl1y61aefgoz7pt",
+      "id": "level_anrra784ls7tb1d0",
       "type": "level",
       "name": "L1 · Great Room, Boulder Hearth & East-West Cantilevers",
-      "parentId": "building_d7ek6km8bnd1kkdu",
+      "parentId": "building_c1014w5kcwq9605s",
       "visible": true,
       "metadata": {},
       "children": [
-        "wall_g3p928kynexhqpx4",
-        "wall_7yu06rysazwvekcw",
-        "wall_stpcxs1pom7ffjkc",
-        "zone_thqvd9wzbtrc055g",
-        "ceiling_7tm4g6dg0emfui5d",
-        "slab_000383gkgky650x6",
-        "wall_3nlaisujouuml54r",
-        "wall_jvj7au2c78k8egw3",
-        "wall_hdy5ra4coylwelmo",
-        "wall_fjsb1s2trwme1pkk",
-        "wall_vjmkchc8p067o8l5",
-        "wall_y90mkgkqsfyq3m9j",
-        "zone_2ak876iul2h2v8x3",
-        "ceiling_08d9bbx6naugq2g1",
-        "floor-opening_0000cvktkm1hwdi6",
-        "floor-opening_3u7gt2wm748x30ul",
-        "separator_v65u7ursv5hqb450",
-        "separator_9rapzx8tcvlgbz96",
-        "separator_rcivcr7o3r8t61me",
-        "zone_7e8lg574z3cwxuzg",
-        "separator_rpqv26vtvni5m4n1",
-        "separator_ex8dhd8n2ftmr0hq",
-        "separator_iyz52wvi9krwbp9b",
-        "zone_mbnd47yh44ewenq7",
-        "separator_e24a7w334sxjpji4",
-        "separator_mpiwfubrdjbvf0rr",
-        "separator_efg6yf276po3hyl5",
-        "separator_pfd267fi2tayz2gi",
-        "zone_bcl6a03kxixvt8xl",
-        "stair_nicldeobsp7uwgh2",
-        "floor-opening_0001ykkgr6mzero3",
-        "procedural-item_a363isuqs21gr4p2",
-        "procedural-item_zbgdy1k2pk8ko6j5",
-        "procedural-item_ul6d9nkk92bznt22",
-        "procedural-item_thviw1zvzxwf3h65"
+        "wall_hujil783c9d2h7lo",
+        "wall_93aokdz4rlmuf4qc",
+        "wall_1u2vjub82t9k6b6j",
+        "zone_iqpx58zq596gcl22",
+        "ceiling_af6uo2w15h5psyek",
+        "slab_0001nf8jg2199z7y",
+        "wall_65s161c1emxbf8fh",
+        "wall_pedlwoxyxk69cayn",
+        "wall_1esfmnr2ok94n3xp",
+        "wall_7aa35vffn7g18uqi",
+        "wall_veq1mwkig3flasv9",
+        "wall_ivbko3uah77apvbl",
+        "zone_g4s7hvw76sjsy2cl",
+        "ceiling_936vd365pgeye46n",
+        "floor-opening_0001f0sxtdrzyw27",
+        "separator_wqqjppin5sgpb6kr",
+        "separator_0c90bmg46uvaz33v",
+        "separator_jxo791f8222url7c",
+        "zone_2m6rhlryy6bb4ne8",
+        "separator_9zbyywt337u1y5w8",
+        "separator_yy8sw41ziem0ycb5",
+        "separator_09j01hz4ev1oieoj",
+        "zone_yiyyr2c3enkis86o",
+        "separator_sa0nag3a2ic3iuvt",
+        "separator_iyyycmmzzajs3jm2",
+        "separator_g8vc2b23yyzol1h5",
+        "separator_dsk7fkvplt6z6kf5",
+        "zone_0wiv8f05kv9s78hv",
+        "stair_iz0hofy1v66fupo8",
+        "floor-opening_0000emdexh4253pn",
+        "procedural-item_n4jj341b28abqeaw",
+        "procedural-item_4o6lgxoe2a9m67je",
+        "procedural-item_pjyzslrmhne794vi",
+        "procedural-item_eee9s3ivupex6a3h"
       ],
       "level": 0,
       "baseElevation": 0,
       "height": 3
     },
-    "level_8sw9o791przjsvdm": {
+    "level_ia77wigae6bs4fc4": {
       "object": "node",
-      "id": "level_8sw9o791przjsvdm",
+      "id": "level_ia77wigae6bs4fc4",
       "type": "level",
       "name": "L0 · Bear Run Waterfall & Bolster Piers",
-      "parentId": "building_d7ek6km8bnd1kkdu",
+      "parentId": "building_c1014w5kcwq9605s",
       "visible": true,
       "metadata": {},
       "children": [
-        "separator_ms3hm7mkayt9r6lt",
-        "separator_9juhaq7poqopohga",
-        "separator_hwhapjjm0tj2sg2x",
-        "separator_jste86lzafzt8fyl",
-        "zone_3cdobf00qkiefihv",
-        "slab_0000ht3wbvgusn8r",
-        "column_w87tez4rmw9tmcws",
-        "column_98kmvra87leg4s9l",
-        "column_nnifd2j5jcuzbwbd",
-        "column_9uvaceq4r6ix4byv",
-        "stair_wurt746yru1x7e93",
-        "procedural-item_dkiu76frk3tyvvzg"
+        "separator_rphft95x2bpcd9oe",
+        "separator_n70hag7qyewi1hdn",
+        "separator_0i1j3u6rvpgq4zha",
+        "separator_9oyzkrqp0qygvnx8",
+        "zone_0k9h40x3rk0win4g",
+        "slab_0001lgg3pdep2yhe",
+        "column_mb2121v3uldw0a2w",
+        "column_0r6rzab3olhtjhes",
+        "column_dy3hr4vo587yhboe",
+        "column_4fzinqxnvchg21gm",
+        "stair_yrlepzetc7b4w8mm",
+        "procedural-item_n1rknjnepmp6gswc"
       ],
       "level": -1,
       "baseElevation": -3.4,
       "height": 3.4
     },
-    "level_hdtduwaqa6lz5rto": {
+    "level_omnlts7tz2aollwf": {
       "object": "node",
-      "id": "level_hdtduwaqa6lz5rto",
+      "id": "level_omnlts7tz2aollwf",
       "type": "level",
       "name": "L2 · Master Suite & South Cross-Axis Cantilever",
-      "parentId": "building_d7ek6km8bnd1kkdu",
+      "parentId": "building_c1014w5kcwq9605s",
       "visible": true,
       "metadata": {},
       "children": [
-        "wall_7fsfi3dvci2n4vty",
-        "wall_45s1e3iji4o6cgdm",
-        "wall_gwvyfjpt328369oa",
-        "wall_fmnmgw3zf4yxsop8",
-        "zone_h7l1mhya2udue93q",
-        "ceiling_0vt9lhwp41ehl739",
-        "slab_00005d85cz1ccnnm",
-        "floor-opening_0001ugfkqj0gehnl",
-        "separator_02ep186l2hs4v33x",
-        "separator_2xts0xnmc243ifq1",
-        "separator_slzmt4td85k9sfrv",
-        "separator_trenuhhxknl92ap4",
-        "zone_er9v6d5yxg8oml7r",
-        "separator_iadsqf9zcfdsyjr7",
-        "separator_7uzmac765bjea1nq",
-        "separator_99yoa6gm1fg8q5jj",
-        "zone_u3s1qj3tzbyw9442",
-        "procedural-item_3zkrxvzbyrr38lxo",
-        "stair_g2s8rvkb4n7php6b",
-        "floor-opening_0002d4ux3cfq6lo6",
-        "procedural-item_l8px0x19yzgz0mu2"
+        "wall_dagmpu0odhhmrftr",
+        "wall_zqj3gljiqhq4nht6",
+        "wall_tpa81hbzsitmm0ni",
+        "wall_ho3w931stjh2jkn4",
+        "zone_7xgz5i90wkvjyje6",
+        "ceiling_inu615kag5zau1od",
+        "slab_0001zqtotpvl4tsw",
+        "floor-opening_00005gm1gjg5ae36",
+        "separator_7h3hzj7fw46yy75w",
+        "separator_luflsu6zfcpebd41",
+        "separator_wnihp3iakd1qirt8",
+        "separator_rcp7mptndytfx9qm",
+        "zone_v6fbozdagtyir443",
+        "separator_njnea79ep8stzys1",
+        "separator_psjtvny8fwbveu37",
+        "separator_nqj5eo56ihg8bvqu",
+        "zone_e6kqb6enqvqt100f",
+        "procedural-item_jiqdw6lskc7s7t5a",
+        "stair_zwjfb1ingbyhgh6s",
+        "floor-opening_000130chzh2be40n",
+        "procedural-item_bb9fuj5i9h3jc63h"
       ],
       "level": 1,
       "baseElevation": 0,
       "height": 2.85
     },
-    "level_gforgy684g5f0slc": {
+    "level_79ncc3nfpalf4s34": {
       "object": "node",
-      "id": "level_gforgy684g5f0slc",
+      "id": "level_79ncc3nfpalf4s34",
       "type": "level",
       "name": "L3 · Study Gallery & Sandstone Chimney Tower",
-      "parentId": "building_d7ek6km8bnd1kkdu",
+      "parentId": "building_c1014w5kcwq9605s",
       "visible": true,
       "metadata": {},
       "children": [
-        "procedural-item_o7d42lcyw7xflmx0",
-        "wall_1ew2ie292pzstyxf",
-        "wall_w5zej4txuyj0u5hm",
-        "wall_16ileux21zhef6qw",
-        "zone_4n8l797nmi4f1tqf",
-        "ceiling_uby2ti4cfwgqvph2",
-        "slab_00024z9cusjj5k89",
-        "floor-opening_0000etb7cbne1zdv",
-        "wall_weu5n4fx1tlkj462",
-        "wall_q7jrnm3ljugrq236",
-        "wall_6utgo4f2y9ypdhw5",
-        "wall_virrhyz66ahpa1xi",
-        "wall_ej1lqnf202wqhprn",
-        "wall_0paltebjky42lff1",
-        "zone_xfnxtt581vmy2lkp",
-        "ceiling_fzkq2bepsslury7j",
-        "separator_5uydemg07pirttq7",
-        "separator_1276prg9fg4olswg",
-        "separator_19pjg7fcfpmykmdz",
-        "zone_ky56h49ehlky2ltj"
+        "procedural-item_vswr3kc8vw721wwb",
+        "wall_ewfc55ijijidbos7",
+        "wall_rv2pq19xq7t4stj8",
+        "wall_3c189t36cv5ux1m5",
+        "zone_16tfy6b7qn0h8ded",
+        "ceiling_3fgnq8om70n21n09",
+        "slab_00038ixeuszd17d9",
+        "floor-opening_0002hjk4yj4qzp38",
+        "wall_9vcoinnjp5y318aa",
+        "wall_cultsnpzit9ohwpg",
+        "wall_8lu06s9fpfrsp337",
+        "wall_s67t0tj83iq3ixoy",
+        "wall_wtqc92nlfdsjczc8",
+        "wall_uupfy6euxtp7gez0",
+        "zone_lp6zaktt3td19oxo",
+        "ceiling_3gic6gkjy0r6n671",
+        "separator_aat7hpprjvclmtqq",
+        "separator_xeabd79m4vtmen10",
+        "separator_ekgoogklgp7o68ji",
+        "zone_xiecffkq2b72445z"
       ],
       "level": 2,
       "baseElevation": 0,
       "height": 2.75
     },
-    "separator_ms3hm7mkayt9r6lt": {
+    "separator_rphft95x2bpcd9oe": {
       "object": "node",
-      "id": "separator_ms3hm7mkayt9r6lt",
+      "id": "separator_rphft95x2bpcd9oe",
       "type": "separator",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "start": [
@@ -217,11 +216,11 @@
         -11.5
       ]
     },
-    "separator_9juhaq7poqopohga": {
+    "separator_n70hag7qyewi1hdn": {
       "object": "node",
-      "id": "separator_9juhaq7poqopohga",
+      "id": "separator_n70hag7qyewi1hdn",
       "type": "separator",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "start": [
@@ -233,11 +232,11 @@
         2.8
       ]
     },
-    "separator_hwhapjjm0tj2sg2x": {
+    "separator_0i1j3u6rvpgq4zha": {
       "object": "node",
-      "id": "separator_hwhapjjm0tj2sg2x",
+      "id": "separator_0i1j3u6rvpgq4zha",
       "type": "separator",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "start": [
@@ -249,11 +248,11 @@
         2.8
       ]
     },
-    "separator_jste86lzafzt8fyl": {
+    "separator_9oyzkrqp0qygvnx8": {
       "object": "node",
-      "id": "separator_jste86lzafzt8fyl",
+      "id": "separator_9oyzkrqp0qygvnx8",
       "type": "separator",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "start": [
@@ -265,12 +264,12 @@
         -11.5
       ]
     },
-    "zone_3cdobf00qkiefihv": {
+    "zone_0k9h40x3rk0win4g": {
       "object": "node",
-      "id": "zone_3cdobf00qkiefihv",
+      "id": "zone_0k9h40x3rk0win4g",
       "type": "zone",
       "name": "Bear Run Waterfall Gorge & Plunge Basin",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -295,10 +294,10 @@
       "autoFromWalls": true,
       "boundaryWallIds": [],
       "boundarySeparatorIds": [
-        "separator_9juhaq7poqopohga",
-        "separator_hwhapjjm0tj2sg2x",
-        "separator_jste86lzafzt8fyl",
-        "separator_ms3hm7mkayt9r6lt"
+        "separator_0i1j3u6rvpgq4zha",
+        "separator_9oyzkrqp0qygvnx8",
+        "separator_n70hag7qyewi1hdn",
+        "separator_rphft95x2bpcd9oe"
       ],
       "seed": [
         0,
@@ -324,14 +323,14 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#f59e0b"
+      "color": "#10b981"
     },
-    "slab_0000ht3wbvgusn8r": {
+    "slab_0001lgg3pdep2yhe": {
       "object": "node",
-      "id": "slab_0000ht3wbvgusn8r",
+      "id": "slab_0001lgg3pdep2yhe",
       "type": "slab",
       "name": "Floor plate",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -363,16 +362,16 @@
       "boundary": "auto",
       "plateRole": "base",
       "zoneIds": [
-        "zone_3cdobf00qkiefihv"
+        "zone_0k9h40x3rk0win4g"
       ],
       "autoFromWalls": true
     },
-    "column_w87tez4rmw9tmcws": {
+    "column_mb2121v3uldw0a2w": {
       "object": "node",
-      "id": "column_w87tez4rmw9tmcws",
+      "id": "column_mb2121v3uldw0a2w",
       "type": "column",
       "name": "Cantilever Concrete Bolster Pier (X=-3.2m)",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -457,12 +456,12 @@
         "shaft": "library:preset-sand"
       }
     },
-    "column_98kmvra87leg4s9l": {
+    "column_0r6rzab3olhtjhes": {
       "object": "node",
-      "id": "column_98kmvra87leg4s9l",
+      "id": "column_0r6rzab3olhtjhes",
       "type": "column",
       "name": "Cantilever Concrete Bolster Pier (X=-0.8m)",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -547,12 +546,12 @@
         "shaft": "library:preset-sand"
       }
     },
-    "column_nnifd2j5jcuzbwbd": {
+    "column_dy3hr4vo587yhboe": {
       "object": "node",
-      "id": "column_nnifd2j5jcuzbwbd",
+      "id": "column_dy3hr4vo587yhboe",
       "type": "column",
       "name": "Cantilever Concrete Bolster Pier (X=1.6m)",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -637,12 +636,12 @@
         "shaft": "library:preset-sand"
       }
     },
-    "column_9uvaceq4r6ix4byv": {
+    "column_4fzinqxnvchg21gm": {
       "object": "node",
-      "id": "column_9uvaceq4r6ix4byv",
+      "id": "column_4fzinqxnvchg21gm",
       "type": "column",
       "name": "Cantilever Concrete Bolster Pier (X=4m)",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -727,12 +726,12 @@
         "shaft": "library:preset-sand"
       }
     },
-    "stair_wurt746yru1x7e93": {
+    "stair_yrlepzetc7b4w8mm": {
       "object": "node",
-      "id": "stair_wurt746yru1x7e93",
+      "id": "stair_yrlepzetc7b4w8mm",
       "type": "stair",
       "name": "Suspended Bear Run Stream Hatch Staircase",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -747,8 +746,8 @@
       ],
       "rotation": 0,
       "stairType": "straight",
-      "fromLevelId": "level_8sw9o791przjsvdm",
-      "toLevelId": "level_gdl1y61aefgoz7pt",
+      "fromLevelId": "level_ia77wigae6bs4fc4",
+      "toLevelId": "level_anrra784ls7tb1d0",
       "slabOpeningMode": "destination",
       "openingOffset": 0.08,
       "width": 1.1,
@@ -765,14 +764,14 @@
       "railingMode": "both",
       "railingHeight": 0.92,
       "children": [
-        "sseg_4iu3gj716666tvtz"
+        "sseg_tnlon92wfrw2403b"
       ]
     },
-    "sseg_4iu3gj716666tvtz": {
+    "sseg_tnlon92wfrw2403b": {
       "object": "node",
-      "id": "sseg_4iu3gj716666tvtz",
+      "id": "sseg_tnlon92wfrw2403b",
       "type": "stair-segment",
-      "parentId": "stair_wurt746yru1x7e93",
+      "parentId": "stair_yrlepzetc7b4w8mm",
       "visible": true,
       "metadata": {},
       "position": [
@@ -790,12 +789,12 @@
       "fillToFloor": true,
       "thickness": 0.25
     },
-    "procedural-item_dkiu76frk3tyvvzg": {
+    "procedural-item_n1rknjnepmp6gswc": {
       "object": "node",
-      "id": "procedural-item_dkiu76frk3tyvvzg",
+      "id": "procedural-item_n1rknjnepmp6gswc",
       "type": "procedural-item",
       "name": "Bear Run Sandstone Waterfall Ledge & Plunge Pool",
-      "parentId": "level_8sw9o791przjsvdm",
+      "parentId": "level_ia77wigae6bs4fc4",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -1060,16 +1059,16 @@
       "children": [],
       "attachments": {}
     },
-    "wall_g3p928kynexhqpx4": {
+    "wall_hujil783c9d2h7lo": {
       "object": "node",
-      "id": "wall_g3p928kynexhqpx4",
+      "id": "wall_hujil783c9d2h7lo",
       "type": "wall",
       "name": "Wall 2",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [
-        "door_6c74jkihnk66jxu7"
+        "door_dpg9y437c7okzju6"
       ],
       "slots": {
         "a": "library:preset-taupe",
@@ -1087,17 +1086,17 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_7yu06rysazwvekcw": {
+    "wall_93aokdz4rlmuf4qc": {
       "object": "node",
-      "id": "wall_7yu06rysazwvekcw",
+      "id": "wall_93aokdz4rlmuf4qc",
       "type": "wall",
       "name": "Wall 3",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [
-        "window_u35fw1x5sdiu6wxj",
-        "window_mcgozo1qft3mphlt"
+        "window_ogtxevfoyjq91zxr",
+        "window_ntmborilt601swbc"
       ],
       "slots": {
         "a": "library:preset-taupe",
@@ -1115,16 +1114,16 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_stpcxs1pom7ffjkc": {
+    "wall_1u2vjub82t9k6b6j": {
       "object": "node",
-      "id": "wall_stpcxs1pom7ffjkc",
+      "id": "wall_1u2vjub82t9k6b6j",
       "type": "wall",
       "name": "Wall 4",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [
-        "window_nqi9r7xjug0be3om"
+        "window_2z4zreqyfyx42ym0"
       ],
       "slots": {
         "a": "library:preset-taupe",
@@ -1142,12 +1141,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "zone_thqvd9wzbtrc055g": {
+    "zone_iqpx58zq596gcl22": {
       "object": "node",
-      "id": "zone_thqvd9wzbtrc055g",
+      "id": "zone_iqpx58zq596gcl22",
       "type": "zone",
       "name": "Pottsville Sandstone Core & Kitchen Wing",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -1175,11 +1174,11 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_7yu06rysazwvekcw",
-        "wall_fjsb1s2trwme1pkk",
-        "wall_g3p928kynexhqpx4",
-        "wall_stpcxs1pom7ffjkc",
-        "wall_vjmkchc8p067o8l5"
+        "wall_1u2vjub82t9k6b6j",
+        "wall_7aa35vffn7g18uqi",
+        "wall_93aokdz4rlmuf4qc",
+        "wall_hujil783c9d2h7lo",
+        "wall_veq1mwkig3flasv9"
       ],
       "boundarySeparatorIds": [],
       "seed": [
@@ -1205,14 +1204,14 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#3b82f6"
+      "color": "#06b6d4"
     },
-    "door_6c74jkihnk66jxu7": {
+    "door_dpg9y437c7okzju6": {
       "object": "node",
-      "id": "door_6c74jkihnk66jxu7",
+      "id": "door_dpg9y437c7okzju6",
       "type": "door",
       "name": "Door 1",
-      "parentId": "wall_g3p928kynexhqpx4",
+      "parentId": "wall_hujil783c9d2h7lo",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -1231,7 +1230,7 @@
       ],
       "side": "back",
       "floorThresholdVersion": 1,
-      "wallId": "wall_g3p928kynexhqpx4",
+      "wallId": "wall_hujil783c9d2h7lo",
       "width": 1.2,
       "height": 2.2,
       "constructionType": "framed",
@@ -1296,12 +1295,12 @@
       "panicBarRods": false,
       "panicBarHeight": 1
     },
-    "window_u35fw1x5sdiu6wxj": {
+    "window_ogtxevfoyjq91zxr": {
       "object": "node",
-      "id": "window_u35fw1x5sdiu6wxj",
+      "id": "window_ogtxevfoyjq91zxr",
       "type": "window",
       "name": "Window 1",
-      "parentId": "wall_7yu06rysazwvekcw",
+      "parentId": "wall_93aokdz4rlmuf4qc",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -1318,7 +1317,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_7yu06rysazwvekcw",
+      "wallId": "wall_93aokdz4rlmuf4qc",
       "width": 2.2,
       "height": 1.35,
       "constructionType": "framed",
@@ -1358,12 +1357,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_mcgozo1qft3mphlt": {
+    "window_ntmborilt601swbc": {
       "object": "node",
-      "id": "window_mcgozo1qft3mphlt",
+      "id": "window_ntmborilt601swbc",
       "type": "window",
       "name": "Window 2",
-      "parentId": "wall_7yu06rysazwvekcw",
+      "parentId": "wall_93aokdz4rlmuf4qc",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -1380,7 +1379,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_7yu06rysazwvekcw",
+      "wallId": "wall_93aokdz4rlmuf4qc",
       "width": 2.2,
       "height": 1.35,
       "constructionType": "framed",
@@ -1420,12 +1419,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_nqi9r7xjug0be3om": {
+    "window_2z4zreqyfyx42ym0": {
       "object": "node",
-      "id": "window_nqi9r7xjug0be3om",
+      "id": "window_2z4zreqyfyx42ym0",
       "type": "window",
       "name": "Window 3",
-      "parentId": "wall_stpcxs1pom7ffjkc",
+      "parentId": "wall_1u2vjub82t9k6b6j",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -1442,7 +1441,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_stpcxs1pom7ffjkc",
+      "wallId": "wall_1u2vjub82t9k6b6j",
       "width": 2,
       "height": 1.35,
       "constructionType": "framed",
@@ -1482,12 +1481,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "ceiling_7tm4g6dg0emfui5d": {
+    "ceiling_af6uo2w15h5psyek": {
       "object": "node",
-      "id": "ceiling_7tm4g6dg0emfui5d",
+      "id": "ceiling_af6uo2w15h5psyek",
       "type": "ceiling",
       "name": "Pottsville Sandstone Core & Kitchen Wing Ceiling",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -1532,22 +1531,22 @@
       "holeMetadata": [
         {
           "source": "floor-opening",
-          "openingId": "floor-opening_0001ykkgr6mzero3"
+          "openingId": "floor-opening_0000emdexh4253pn"
         }
       ],
       "openingIds": [
-        "floor-opening_0001ykkgr6mzero3"
+        "floor-opening_0000emdexh4253pn"
       ],
       "boundary": "auto",
-      "zoneId": "zone_thqvd9wzbtrc055g",
+      "zoneId": "zone_iqpx58zq596gcl22",
       "autoFromWalls": true
     },
-    "slab_000383gkgky650x6": {
+    "slab_0001nf8jg2199z7y": {
       "object": "node",
-      "id": "slab_000383gkgky650x6",
+      "id": "slab_0001nf8jg2199z7y",
       "type": "slab",
       "name": "Floor plate",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -1611,24 +1610,6 @@
       "holes": [
         [
           [
-            3.2,
-            -1.1
-          ],
-          [
-            3.2,
-            1.4
-          ],
-          [
-            4.55,
-            1.4
-          ],
-          [
-            4.55,
-            -1.1
-          ]
-        ],
-        [
-          [
             2.57,
             -2.4747
           ],
@@ -1649,11 +1630,7 @@
       "holeMetadata": [
         {
           "source": "floor-opening",
-          "openingId": "floor-opening_3u7gt2wm748x30ul"
-        },
-        {
-          "source": "floor-opening",
-          "openingId": "floor-opening_0000cvktkm1hwdi6"
+          "openingId": "floor-opening_0001f0sxtdrzyw27"
         }
       ],
       "elevation": 0.05,
@@ -1665,26 +1642,26 @@
       "boundary": "auto",
       "plateRole": "base",
       "zoneIds": [
-        "zone_2ak876iul2h2v8x3",
-        "zone_7e8lg574z3cwxuzg",
-        "zone_bcl6a03kxixvt8xl",
-        "zone_mbnd47yh44ewenq7",
-        "zone_thqvd9wzbtrc055g"
+        "zone_0wiv8f05kv9s78hv",
+        "zone_2m6rhlryy6bb4ne8",
+        "zone_g4s7hvw76sjsy2cl",
+        "zone_iqpx58zq596gcl22",
+        "zone_yiyyr2c3enkis86o"
       ],
       "autoFromWalls": true
     },
-    "wall_3nlaisujouuml54r": {
+    "wall_65s161c1emxbf8fh": {
       "object": "node",
-      "id": "wall_3nlaisujouuml54r",
+      "id": "wall_65s161c1emxbf8fh",
       "type": "wall",
       "name": "Wall 5",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [
-        "window_hc6ubb31d51s8ptk",
-        "window_vi15sugl4rxq4tv6",
-        "window_vetvi3q5mjhmxkhj"
+        "window_f704zgokymukkt32",
+        "window_7dklduhle8uefbe3",
+        "window_e0xgy79s6qn0ais3"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -1702,18 +1679,18 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_jvj7au2c78k8egw3": {
+    "wall_pedlwoxyxk69cayn": {
       "object": "node",
-      "id": "wall_jvj7au2c78k8egw3",
+      "id": "wall_pedlwoxyxk69cayn",
       "type": "wall",
       "name": "Wall 6",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [
-        "door_7k6w0es3ymiwmhm7",
-        "window_ufzzm740xzqbh15o",
-        "window_fag2ihioo91aaa0p"
+        "door_r16ccqxzhb20dgwa",
+        "window_67n4cbptafb7i7lv",
+        "window_y5akqsy1ibzxlvs2"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -1731,12 +1708,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_hdy5ra4coylwelmo": {
+    "wall_1esfmnr2ok94n3xp": {
       "object": "node",
-      "id": "wall_hdy5ra4coylwelmo",
+      "id": "wall_1esfmnr2ok94n3xp",
       "type": "wall",
       "name": "Wall 7",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -1756,12 +1733,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_fjsb1s2trwme1pkk": {
+    "wall_7aa35vffn7g18uqi": {
       "object": "node",
-      "id": "wall_fjsb1s2trwme1pkk",
+      "id": "wall_7aa35vffn7g18uqi",
       "type": "wall",
       "name": "Wall 1",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -1781,12 +1758,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_vjmkchc8p067o8l5": {
+    "wall_veq1mwkig3flasv9": {
       "object": "node",
-      "id": "wall_vjmkchc8p067o8l5",
+      "id": "wall_veq1mwkig3flasv9",
       "type": "wall",
       "name": "Wall 1",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -1806,18 +1783,18 @@
       "frontSide": "interior",
       "backSide": "interior"
     },
-    "wall_y90mkgkqsfyq3m9j": {
+    "wall_ivbko3uah77apvbl": {
       "object": "node",
-      "id": "wall_y90mkgkqsfyq3m9j",
+      "id": "wall_ivbko3uah77apvbl",
       "type": "wall",
       "name": "Wall 8",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [
-        "door_h3f99m3igasyuxe0",
-        "window_3yd95tq7dq0814gb",
-        "window_28qbzdilojyhqhya"
+        "door_pfgl2stwnor8lijv",
+        "window_y1j7whn8urx0ewob",
+        "window_hqj9suqvegk08ujj"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -1835,12 +1812,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "zone_2ak876iul2h2v8x3": {
+    "zone_g4s7hvw76sjsy2cl": {
       "object": "node",
-      "id": "zone_2ak876iul2h2v8x3",
+      "id": "zone_g4s7hvw76sjsy2cl",
       "type": "zone",
       "name": "Fallingwater Great Room & Boulder Hearth",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -1876,11 +1853,11 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_3nlaisujouuml54r",
-        "wall_hdy5ra4coylwelmo",
-        "wall_jvj7au2c78k8egw3",
-        "wall_vjmkchc8p067o8l5",
-        "wall_y90mkgkqsfyq3m9j"
+        "wall_1esfmnr2ok94n3xp",
+        "wall_65s161c1emxbf8fh",
+        "wall_ivbko3uah77apvbl",
+        "wall_pedlwoxyxk69cayn",
+        "wall_veq1mwkig3flasv9"
       ],
       "boundarySeparatorIds": [],
       "seed": [
@@ -1906,14 +1883,14 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#06b6d4"
+      "color": "#84cc16"
     },
-    "door_7k6w0es3ymiwmhm7": {
+    "door_r16ccqxzhb20dgwa": {
       "object": "node",
-      "id": "door_7k6w0es3ymiwmhm7",
+      "id": "door_r16ccqxzhb20dgwa",
       "type": "door",
       "name": "Door 2",
-      "parentId": "wall_jvj7au2c78k8egw3",
+      "parentId": "wall_pedlwoxyxk69cayn",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -1932,7 +1909,7 @@
       ],
       "side": "back",
       "floorThresholdVersion": 1,
-      "wallId": "wall_jvj7au2c78k8egw3",
+      "wallId": "wall_pedlwoxyxk69cayn",
       "width": 1.15,
       "height": 2.2,
       "constructionType": "framed",
@@ -1997,12 +1974,12 @@
       "panicBarRods": false,
       "panicBarHeight": 1
     },
-    "door_h3f99m3igasyuxe0": {
+    "door_pfgl2stwnor8lijv": {
       "object": "node",
-      "id": "door_h3f99m3igasyuxe0",
+      "id": "door_pfgl2stwnor8lijv",
       "type": "door",
       "name": "Door 3",
-      "parentId": "wall_y90mkgkqsfyq3m9j",
+      "parentId": "wall_ivbko3uah77apvbl",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2021,7 +1998,7 @@
       ],
       "side": "back",
       "floorThresholdVersion": 1,
-      "wallId": "wall_y90mkgkqsfyq3m9j",
+      "wallId": "wall_ivbko3uah77apvbl",
       "width": 1.15,
       "height": 2.2,
       "constructionType": "framed",
@@ -2086,12 +2063,12 @@
       "panicBarRods": false,
       "panicBarHeight": 1
     },
-    "window_hc6ubb31d51s8ptk": {
+    "window_f704zgokymukkt32": {
       "object": "node",
-      "id": "window_hc6ubb31d51s8ptk",
+      "id": "window_f704zgokymukkt32",
       "type": "window",
       "name": "Window 4",
-      "parentId": "wall_3nlaisujouuml54r",
+      "parentId": "wall_65s161c1emxbf8fh",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2108,7 +2085,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_3nlaisujouuml54r",
+      "wallId": "wall_65s161c1emxbf8fh",
       "width": 4.2,
       "height": 2,
       "constructionType": "framed",
@@ -2148,12 +2125,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_ufzzm740xzqbh15o": {
+    "window_67n4cbptafb7i7lv": {
       "object": "node",
-      "id": "window_ufzzm740xzqbh15o",
+      "id": "window_67n4cbptafb7i7lv",
       "type": "window",
       "name": "Window 5",
-      "parentId": "wall_jvj7au2c78k8egw3",
+      "parentId": "wall_pedlwoxyxk69cayn",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2170,7 +2147,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_jvj7au2c78k8egw3",
+      "wallId": "wall_pedlwoxyxk69cayn",
       "width": 2,
       "height": 2,
       "constructionType": "framed",
@@ -2210,12 +2187,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_3yd95tq7dq0814gb": {
+    "window_y1j7whn8urx0ewob": {
       "object": "node",
-      "id": "window_3yd95tq7dq0814gb",
+      "id": "window_y1j7whn8urx0ewob",
       "type": "window",
       "name": "Window 6",
-      "parentId": "wall_y90mkgkqsfyq3m9j",
+      "parentId": "wall_ivbko3uah77apvbl",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2232,7 +2209,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_y90mkgkqsfyq3m9j",
+      "wallId": "wall_ivbko3uah77apvbl",
       "width": 2,
       "height": 2,
       "constructionType": "framed",
@@ -2272,12 +2249,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "ceiling_08d9bbx6naugq2g1": {
+    "ceiling_936vd365pgeye46n": {
       "object": "node",
-      "id": "ceiling_08d9bbx6naugq2g1",
+      "id": "ceiling_936vd365pgeye46n",
       "type": "ceiling",
       "name": "Fallingwater Great Room & Boulder Hearth Ceiling",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -2310,15 +2287,15 @@
       "holes": [],
       "holeMetadata": [],
       "boundary": "auto",
-      "zoneId": "zone_2ak876iul2h2v8x3",
+      "zoneId": "zone_g4s7hvw76sjsy2cl",
       "autoFromWalls": true
     },
-    "floor-opening_0000cvktkm1hwdi6": {
+    "floor-opening_0001f0sxtdrzyw27": {
       "object": "node",
-      "id": "floor-opening_0000cvktkm1hwdi6",
+      "id": "floor-opening_0001f0sxtdrzyw27",
       "type": "floor-opening",
       "name": "Stair opening",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -2340,7 +2317,7 @@
         ]
       ],
       "legacyPlateCuts": {
-        "slab_000383gkgky650x6": [
+        "slab_0001nf8jg2199z7y": [
           [
             [
               2.57,
@@ -2362,18 +2339,18 @@
         ]
       },
       "source": "stair",
-      "ownerId": "stair_wurt746yru1x7e93",
-      "surfaceId": "slab_000383gkgky650x6",
+      "ownerId": "stair_yrlepzetc7b4w8mm",
+      "surfaceId": "slab_0001nf8jg2199z7y",
       "drawnOn": "floor",
       "cutsPrimary": true,
       "cutsAdjacent": false
     },
-    "window_vi15sugl4rxq4tv6": {
+    "window_7dklduhle8uefbe3": {
       "object": "node",
-      "id": "window_vi15sugl4rxq4tv6",
+      "id": "window_7dklduhle8uefbe3",
       "type": "window",
       "name": "Window 7",
-      "parentId": "wall_3nlaisujouuml54r",
+      "parentId": "wall_65s161c1emxbf8fh",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2390,7 +2367,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_3nlaisujouuml54r",
+      "wallId": "wall_65s161c1emxbf8fh",
       "width": 1.55,
       "height": 2,
       "constructionType": "framed",
@@ -2423,7 +2400,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "start",
-        "partnerId": "window_28qbzdilojyhqhya",
+        "partnerId": "window_hqj9suqvegk08ujj",
         "post": "none"
       },
       "sill": true,
@@ -2432,12 +2409,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_28qbzdilojyhqhya": {
+    "window_hqj9suqvegk08ujj": {
       "object": "node",
-      "id": "window_28qbzdilojyhqhya",
+      "id": "window_hqj9suqvegk08ujj",
       "type": "window",
       "name": "Window 7",
-      "parentId": "wall_y90mkgkqsfyq3m9j",
+      "parentId": "wall_ivbko3uah77apvbl",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2454,7 +2431,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_y90mkgkqsfyq3m9j",
+      "wallId": "wall_ivbko3uah77apvbl",
       "width": 1.55,
       "height": 2,
       "constructionType": "framed",
@@ -2487,7 +2464,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "end",
-        "partnerId": "window_vi15sugl4rxq4tv6",
+        "partnerId": "window_7dklduhle8uefbe3",
         "post": "none"
       },
       "sill": true,
@@ -2496,12 +2473,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_vetvi3q5mjhmxkhj": {
+    "window_e0xgy79s6qn0ais3": {
       "object": "node",
-      "id": "window_vetvi3q5mjhmxkhj",
+      "id": "window_e0xgy79s6qn0ais3",
       "type": "window",
       "name": "Window 9",
-      "parentId": "wall_3nlaisujouuml54r",
+      "parentId": "wall_65s161c1emxbf8fh",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2518,7 +2495,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_3nlaisujouuml54r",
+      "wallId": "wall_65s161c1emxbf8fh",
       "width": 1.55,
       "height": 2,
       "constructionType": "framed",
@@ -2551,7 +2528,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "end",
-        "partnerId": "window_fag2ihioo91aaa0p",
+        "partnerId": "window_y5akqsy1ibzxlvs2",
         "post": "none"
       },
       "sill": true,
@@ -2560,12 +2537,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_fag2ihioo91aaa0p": {
+    "window_y5akqsy1ibzxlvs2": {
       "object": "node",
-      "id": "window_fag2ihioo91aaa0p",
+      "id": "window_y5akqsy1ibzxlvs2",
       "type": "window",
       "name": "Window 9",
-      "parentId": "wall_jvj7au2c78k8egw3",
+      "parentId": "wall_pedlwoxyxk69cayn",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -2582,7 +2559,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_jvj7au2c78k8egw3",
+      "wallId": "wall_pedlwoxyxk69cayn",
       "width": 1.55,
       "height": 2,
       "constructionType": "framed",
@@ -2615,7 +2592,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "start",
-        "partnerId": "window_vetvi3q5mjhmxkhj",
+        "partnerId": "window_e0xgy79s6qn0ais3",
         "post": "none"
       },
       "sill": true,
@@ -2624,42 +2601,11 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "floor-opening_3u7gt2wm748x30ul": {
+    "separator_wqqjppin5sgpb6kr": {
       "object": "node",
-      "id": "floor-opening_3u7gt2wm748x30ul",
-      "type": "floor-opening",
-      "name": "Floor opening",
-      "parentId": "level_gdl1y61aefgoz7pt",
-      "visible": true,
-      "metadata": {},
-      "polygon": [
-        [
-          3.2,
-          -1.1
-        ],
-        [
-          4.550000000000001,
-          -1.1
-        ],
-        [
-          4.550000000000001,
-          1.4
-        ],
-        [
-          3.2,
-          1.4
-        ]
-      ],
-      "source": "manual",
-      "drawnOn": "floor",
-      "cutsPrimary": true,
-      "cutsAdjacent": false
-    },
-    "separator_v65u7ursv5hqb450": {
-      "object": "node",
-      "id": "separator_v65u7ursv5hqb450",
+      "id": "separator_wqqjppin5sgpb6kr",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2671,11 +2617,11 @@
         -3.8
       ]
     },
-    "separator_9rapzx8tcvlgbz96": {
+    "separator_0c90bmg46uvaz33v": {
       "object": "node",
-      "id": "separator_9rapzx8tcvlgbz96",
+      "id": "separator_0c90bmg46uvaz33v",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2687,11 +2633,11 @@
         2
       ]
     },
-    "separator_rcivcr7o3r8t61me": {
+    "separator_jxo791f8222url7c": {
       "object": "node",
-      "id": "separator_rcivcr7o3r8t61me",
+      "id": "separator_jxo791f8222url7c",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2703,12 +2649,12 @@
         -3.8
       ]
     },
-    "zone_7e8lg574z3cwxuzg": {
+    "zone_2m6rhlryy6bb4ne8": {
       "object": "node",
-      "id": "zone_7e8lg574z3cwxuzg",
+      "id": "zone_2m6rhlryy6bb4ne8",
       "type": "zone",
       "name": "West Living Cantilever Terrace",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -2736,13 +2682,13 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_fjsb1s2trwme1pkk",
-        "wall_y90mkgkqsfyq3m9j"
+        "wall_7aa35vffn7g18uqi",
+        "wall_ivbko3uah77apvbl"
       ],
       "boundarySeparatorIds": [
-        "separator_9rapzx8tcvlgbz96",
-        "separator_rcivcr7o3r8t61me",
-        "separator_v65u7ursv5hqb450"
+        "separator_0c90bmg46uvaz33v",
+        "separator_jxo791f8222url7c",
+        "separator_wqqjppin5sgpb6kr"
       ],
       "seed": [
         -8,
@@ -2768,13 +2714,13 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#6366f1"
+      "color": "#ef4444"
     },
-    "separator_rpqv26vtvni5m4n1": {
+    "separator_9zbyywt337u1y5w8": {
       "object": "node",
-      "id": "separator_rpqv26vtvni5m4n1",
+      "id": "separator_9zbyywt337u1y5w8",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2786,11 +2732,11 @@
         -3.4
       ]
     },
-    "separator_ex8dhd8n2ftmr0hq": {
+    "separator_yy8sw41ziem0ycb5": {
       "object": "node",
-      "id": "separator_ex8dhd8n2ftmr0hq",
+      "id": "separator_yy8sw41ziem0ycb5",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2802,11 +2748,11 @@
         2
       ]
     },
-    "separator_iyz52wvi9krwbp9b": {
+    "separator_09j01hz4ev1oieoj": {
       "object": "node",
-      "id": "separator_iyz52wvi9krwbp9b",
+      "id": "separator_09j01hz4ev1oieoj",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2818,12 +2764,12 @@
         2
       ]
     },
-    "zone_mbnd47yh44ewenq7": {
+    "zone_yiyyr2c3enkis86o": {
       "object": "node",
-      "id": "zone_mbnd47yh44ewenq7",
+      "id": "zone_yiyyr2c3enkis86o",
       "type": "zone",
       "name": "East Waterfall Overlook Cantilever Terrace",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -2851,12 +2797,12 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_jvj7au2c78k8egw3"
+        "wall_pedlwoxyxk69cayn"
       ],
       "boundarySeparatorIds": [
-        "separator_ex8dhd8n2ftmr0hq",
-        "separator_iyz52wvi9krwbp9b",
-        "separator_rpqv26vtvni5m4n1"
+        "separator_09j01hz4ev1oieoj",
+        "separator_9zbyywt337u1y5w8",
+        "separator_yy8sw41ziem0ycb5"
       ],
       "seed": [
         8.2,
@@ -2882,13 +2828,13 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#06b6d4"
+      "color": "#f97316"
     },
-    "separator_e24a7w334sxjpji4": {
+    "separator_sa0nag3a2ic3iuvt": {
       "object": "node",
-      "id": "separator_e24a7w334sxjpji4",
+      "id": "separator_sa0nag3a2ic3iuvt",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2900,11 +2846,11 @@
         2
       ]
     },
-    "separator_mpiwfubrdjbvf0rr": {
+    "separator_iyyycmmzzajs3jm2": {
       "object": "node",
-      "id": "separator_mpiwfubrdjbvf0rr",
+      "id": "separator_iyyycmmzzajs3jm2",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2916,11 +2862,11 @@
         11.2
       ]
     },
-    "separator_efg6yf276po3hyl5": {
+    "separator_g8vc2b23yyzol1h5": {
       "object": "node",
-      "id": "separator_efg6yf276po3hyl5",
+      "id": "separator_g8vc2b23yyzol1h5",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2932,11 +2878,11 @@
         11.2
       ]
     },
-    "separator_pfd267fi2tayz2gi": {
+    "separator_dsk7fkvplt6z6kf5": {
       "object": "node",
-      "id": "separator_pfd267fi2tayz2gi",
+      "id": "separator_dsk7fkvplt6z6kf5",
       "type": "separator",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "start": [
@@ -2948,12 +2894,12 @@
         7.6
       ]
     },
-    "zone_bcl6a03kxixvt8xl": {
+    "zone_0wiv8f05kv9s78hv": {
       "object": "node",
-      "id": "zone_bcl6a03kxixvt8xl",
+      "id": "zone_0wiv8f05kv9s78hv",
       "type": "zone",
       "name": "Bear Run Stone Entry Bridge",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -2985,14 +2931,14 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_g3p928kynexhqpx4",
-        "wall_hdy5ra4coylwelmo"
+        "wall_1esfmnr2ok94n3xp",
+        "wall_hujil783c9d2h7lo"
       ],
       "boundarySeparatorIds": [
-        "separator_e24a7w334sxjpji4",
-        "separator_efg6yf276po3hyl5",
-        "separator_mpiwfubrdjbvf0rr",
-        "separator_pfd267fi2tayz2gi"
+        "separator_dsk7fkvplt6z6kf5",
+        "separator_g8vc2b23yyzol1h5",
+        "separator_iyyycmmzzajs3jm2",
+        "separator_sa0nag3a2ic3iuvt"
       ],
       "seed": [
         6.1,
@@ -3018,14 +2964,14 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#f97316"
+      "color": "#84cc16"
     },
-    "stair_nicldeobsp7uwgh2": {
+    "stair_iz0hofy1v66fupo8": {
       "object": "node",
-      "id": "stair_nicldeobsp7uwgh2",
+      "id": "stair_iz0hofy1v66fupo8",
       "type": "stair",
       "name": "Main Sandstone Core Staircase (L1 to L2)",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -3040,8 +2986,8 @@
       ],
       "rotation": 0,
       "stairType": "straight",
-      "fromLevelId": "level_gdl1y61aefgoz7pt",
-      "toLevelId": "level_hdtduwaqa6lz5rto",
+      "fromLevelId": "level_anrra784ls7tb1d0",
+      "toLevelId": "level_omnlts7tz2aollwf",
       "slabOpeningMode": "destination",
       "openingOffset": 0.08,
       "width": 1,
@@ -3058,14 +3004,14 @@
       "railingMode": "both",
       "railingHeight": 0.92,
       "children": [
-        "sseg_i0t3lcjibsumc5tm"
+        "sseg_7nz1y1g8kx8j0j14"
       ]
     },
-    "sseg_i0t3lcjibsumc5tm": {
+    "sseg_7nz1y1g8kx8j0j14": {
       "object": "node",
-      "id": "sseg_i0t3lcjibsumc5tm",
+      "id": "sseg_7nz1y1g8kx8j0j14",
       "type": "stair-segment",
-      "parentId": "stair_nicldeobsp7uwgh2",
+      "parentId": "stair_iz0hofy1v66fupo8",
       "visible": true,
       "metadata": {},
       "position": [
@@ -3083,12 +3029,12 @@
       "fillToFloor": true,
       "thickness": 0.25
     },
-    "floor-opening_0001ykkgr6mzero3": {
+    "floor-opening_0000emdexh4253pn": {
       "object": "node",
-      "id": "floor-opening_0001ykkgr6mzero3",
+      "id": "floor-opening_0000emdexh4253pn",
       "type": "floor-opening",
       "name": "Stair opening",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -3110,7 +3056,7 @@
         ]
       ],
       "legacyCeilingCuts": {
-        "ceiling_7tm4g6dg0emfui5d": [
+        "ceiling_af6uo2w15h5psyek": [
           [
             [
               -2.98,
@@ -3132,18 +3078,18 @@
         ]
       },
       "source": "stair",
-      "ownerId": "stair_nicldeobsp7uwgh2",
-      "surfaceId": "ceiling_7tm4g6dg0emfui5d",
+      "ownerId": "stair_iz0hofy1v66fupo8",
+      "surfaceId": "ceiling_af6uo2w15h5psyek",
       "drawnOn": "ceiling",
       "cutsPrimary": true,
       "cutsAdjacent": false
     },
-    "procedural-item_a363isuqs21gr4p2": {
+    "procedural-item_n4jj341b28abqeaw": {
       "object": "node",
-      "id": "procedural-item_a363isuqs21gr4p2",
+      "id": "procedural-item_n4jj341b28abqeaw",
       "type": "procedural-item",
       "name": "Protruding Bear Run Hearth Boulder & Swinging Kettle",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -3321,18 +3267,18 @@
       ],
       "rotation": [
         0,
-        0,
+        3.141592653589793,
         0
       ],
       "children": [],
       "attachments": {}
     },
-    "procedural-item_zbgdy1k2pk8ko6j5": {
+    "procedural-item_4o6lgxoe2a9m67je": {
       "object": "node",
-      "id": "procedural-item_zbgdy1k2pk8ko6j5",
+      "id": "procedural-item_4o6lgxoe2a9m67je",
       "type": "procedural-item",
       "name": "South Overlook Built-In Walnut Banquette",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -3525,12 +3471,12 @@
       "children": [],
       "attachments": {}
     },
-    "procedural-item_ul6d9nkk92bznt22": {
+    "procedural-item_pjyzslrmhne794vi": {
       "object": "node",
-      "id": "procedural-item_ul6d9nkk92bznt22",
+      "id": "procedural-item_pjyzslrmhne794vi",
       "type": "procedural-item",
       "name": "Great Room Walnut Table & Hassocks",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -3690,12 +3636,12 @@
       "children": [],
       "attachments": {}
     },
-    "procedural-item_thviw1zvzxwf3h65": {
+    "procedural-item_eee9s3ivupex6a3h": {
       "object": "node",
-      "id": "procedural-item_thviw1zvzxwf3h65",
+      "id": "procedural-item_eee9s3ivupex6a3h",
       "type": "procedural-item",
       "name": "North Alcove Built-In Walnut Dining Set",
-      "parentId": "level_gdl1y61aefgoz7pt",
+      "parentId": "level_anrra784ls7tb1d0",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -3855,18 +3801,18 @@
       "children": [],
       "attachments": {}
     },
-    "wall_7fsfi3dvci2n4vty": {
+    "wall_dagmpu0odhhmrftr": {
       "object": "node",
-      "id": "wall_7fsfi3dvci2n4vty",
+      "id": "wall_dagmpu0odhhmrftr",
       "type": "wall",
       "name": "Wall 10",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "children": [
-        "door_uyme09wxwy0glxv7",
-        "window_1t1fk6j0p0c7imf7",
-        "window_jojsg9mw7nh7etsu"
+        "door_d8rc4vkjhs6i6ban",
+        "window_24nrbn3n3y4klz8a",
+        "window_7w60ae3usakaty34"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -3884,17 +3830,17 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_45s1e3iji4o6cgdm": {
+    "wall_zqj3gljiqhq4nht6": {
       "object": "node",
-      "id": "wall_45s1e3iji4o6cgdm",
+      "id": "wall_zqj3gljiqhq4nht6",
       "type": "wall",
       "name": "Wall 11",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "children": [
-        "window_nrins19uiianptva",
-        "window_2alq3ij04ow0wpz9"
+        "window_ojazmm1b2zjfnn5j",
+        "window_l5jedhx7ao6qh21n"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -3912,16 +3858,16 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_gwvyfjpt328369oa": {
+    "wall_tpa81hbzsitmm0ni": {
       "object": "node",
-      "id": "wall_gwvyfjpt328369oa",
+      "id": "wall_tpa81hbzsitmm0ni",
       "type": "wall",
       "name": "Wall 12",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "children": [
-        "window_7otjlgwtwwrry9s7"
+        "window_mls88j4d5p8wjdha"
       ],
       "slots": {
         "a": "library:preset-taupe",
@@ -3939,16 +3885,16 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_fmnmgw3zf4yxsop8": {
+    "wall_ho3w931stjh2jkn4": {
       "object": "node",
-      "id": "wall_fmnmgw3zf4yxsop8",
+      "id": "wall_ho3w931stjh2jkn4",
       "type": "wall",
       "name": "Wall 13",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "children": [
-        "door_awx6zpxlewdibrre"
+        "door_sz2e0u8tj89nsa3b"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -3966,12 +3912,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "zone_h7l1mhya2udue93q": {
+    "zone_7xgz5i90wkvjyje6": {
       "object": "node",
-      "id": "zone_h7l1mhya2udue93q",
+      "id": "zone_7xgz5i90wkvjyje6",
       "type": "zone",
       "name": "Master Bedroom Suite & Dressing Hall",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -4007,10 +3953,10 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_45s1e3iji4o6cgdm",
-        "wall_7fsfi3dvci2n4vty",
-        "wall_fmnmgw3zf4yxsop8",
-        "wall_gwvyfjpt328369oa"
+        "wall_dagmpu0odhhmrftr",
+        "wall_ho3w931stjh2jkn4",
+        "wall_tpa81hbzsitmm0ni",
+        "wall_zqj3gljiqhq4nht6"
       ],
       "boundarySeparatorIds": [],
       "seed": [
@@ -4036,14 +3982,14 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#f97316"
+      "color": "#a855f7"
     },
-    "door_uyme09wxwy0glxv7": {
+    "door_d8rc4vkjhs6i6ban": {
       "object": "node",
-      "id": "door_uyme09wxwy0glxv7",
+      "id": "door_d8rc4vkjhs6i6ban",
       "type": "door",
       "name": "Door 1",
-      "parentId": "wall_7fsfi3dvci2n4vty",
+      "parentId": "wall_dagmpu0odhhmrftr",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -4062,7 +4008,7 @@
       ],
       "side": "back",
       "floorThresholdVersion": 1,
-      "wallId": "wall_7fsfi3dvci2n4vty",
+      "wallId": "wall_dagmpu0odhhmrftr",
       "width": 1.15,
       "height": 2.15,
       "constructionType": "framed",
@@ -4127,12 +4073,12 @@
       "panicBarRods": false,
       "panicBarHeight": 1
     },
-    "door_awx6zpxlewdibrre": {
+    "door_sz2e0u8tj89nsa3b": {
       "object": "node",
-      "id": "door_awx6zpxlewdibrre",
+      "id": "door_sz2e0u8tj89nsa3b",
       "type": "door",
       "name": "Door 2",
-      "parentId": "wall_fmnmgw3zf4yxsop8",
+      "parentId": "wall_ho3w931stjh2jkn4",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -4151,7 +4097,7 @@
       ],
       "side": "back",
       "floorThresholdVersion": 1,
-      "wallId": "wall_fmnmgw3zf4yxsop8",
+      "wallId": "wall_ho3w931stjh2jkn4",
       "width": 1.1,
       "height": 2.15,
       "constructionType": "framed",
@@ -4216,12 +4162,12 @@
       "panicBarRods": false,
       "panicBarHeight": 1
     },
-    "window_1t1fk6j0p0c7imf7": {
+    "window_24nrbn3n3y4klz8a": {
       "object": "node",
-      "id": "window_1t1fk6j0p0c7imf7",
+      "id": "window_24nrbn3n3y4klz8a",
       "type": "window",
       "name": "Window 1",
-      "parentId": "wall_7fsfi3dvci2n4vty",
+      "parentId": "wall_dagmpu0odhhmrftr",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -4238,7 +4184,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_7fsfi3dvci2n4vty",
+      "wallId": "wall_dagmpu0odhhmrftr",
       "width": 2,
       "height": 1.8,
       "constructionType": "framed",
@@ -4278,12 +4224,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_nrins19uiianptva": {
+    "window_ojazmm1b2zjfnn5j": {
       "object": "node",
-      "id": "window_nrins19uiianptva",
+      "id": "window_ojazmm1b2zjfnn5j",
       "type": "window",
       "name": "Window 2",
-      "parentId": "wall_45s1e3iji4o6cgdm",
+      "parentId": "wall_zqj3gljiqhq4nht6",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -4300,7 +4246,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_45s1e3iji4o6cgdm",
+      "wallId": "wall_zqj3gljiqhq4nht6",
       "width": 2.8,
       "height": 1.8,
       "constructionType": "framed",
@@ -4340,12 +4286,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_7otjlgwtwwrry9s7": {
+    "window_mls88j4d5p8wjdha": {
       "object": "node",
-      "id": "window_7otjlgwtwwrry9s7",
+      "id": "window_mls88j4d5p8wjdha",
       "type": "window",
       "name": "Window 3",
-      "parentId": "wall_gwvyfjpt328369oa",
+      "parentId": "wall_tpa81hbzsitmm0ni",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -4362,7 +4308,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_gwvyfjpt328369oa",
+      "wallId": "wall_tpa81hbzsitmm0ni",
       "width": 2.6,
       "height": 1.3,
       "constructionType": "framed",
@@ -4402,12 +4348,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "ceiling_0vt9lhwp41ehl739": {
+    "ceiling_inu615kag5zau1od": {
       "object": "node",
-      "id": "ceiling_0vt9lhwp41ehl739",
+      "id": "ceiling_inu615kag5zau1od",
       "type": "ceiling",
       "name": "Master Bedroom Suite & Dressing Hall Ceiling",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -4452,22 +4398,22 @@
       "holeMetadata": [
         {
           "source": "floor-opening",
-          "openingId": "floor-opening_0002d4ux3cfq6lo6"
+          "openingId": "floor-opening_000130chzh2be40n"
         }
       ],
       "openingIds": [
-        "floor-opening_0002d4ux3cfq6lo6"
+        "floor-opening_000130chzh2be40n"
       ],
       "boundary": "auto",
-      "zoneId": "zone_h7l1mhya2udue93q",
+      "zoneId": "zone_7xgz5i90wkvjyje6",
       "autoFromWalls": true
     },
-    "slab_00005d85cz1ccnnm": {
+    "slab_0001zqtotpvl4tsw": {
       "object": "node",
-      "id": "slab_00005d85cz1ccnnm",
+      "id": "slab_0001zqtotpvl4tsw",
       "type": "slab",
       "name": "Floor plate",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -4543,7 +4489,7 @@
       "holeMetadata": [
         {
           "source": "floor-opening",
-          "openingId": "floor-opening_0001ugfkqj0gehnl"
+          "openingId": "floor-opening_00005gm1gjg5ae36"
         }
       ],
       "elevation": 0.05,
@@ -4555,18 +4501,18 @@
       "boundary": "auto",
       "plateRole": "base",
       "zoneIds": [
-        "zone_er9v6d5yxg8oml7r",
-        "zone_h7l1mhya2udue93q",
-        "zone_u3s1qj3tzbyw9442"
+        "zone_7xgz5i90wkvjyje6",
+        "zone_e6kqb6enqvqt100f",
+        "zone_v6fbozdagtyir443"
       ],
       "autoFromWalls": true
     },
-    "floor-opening_0001ugfkqj0gehnl": {
+    "floor-opening_00005gm1gjg5ae36": {
       "object": "node",
-      "id": "floor-opening_0001ugfkqj0gehnl",
+      "id": "floor-opening_00005gm1gjg5ae36",
       "type": "floor-opening",
       "name": "Stair opening",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -4588,7 +4534,7 @@
         ]
       ],
       "legacyPlateCuts": {
-        "slab_00005d85cz1ccnnm": [
+        "slab_0001zqtotpvl4tsw": [
           [
             [
               -2.98,
@@ -4610,18 +4556,18 @@
         ]
       },
       "source": "stair",
-      "ownerId": "stair_nicldeobsp7uwgh2",
-      "surfaceId": "slab_00005d85cz1ccnnm",
+      "ownerId": "stair_iz0hofy1v66fupo8",
+      "surfaceId": "slab_0001zqtotpvl4tsw",
       "drawnOn": "floor",
       "cutsPrimary": true,
       "cutsAdjacent": false
     },
-    "window_jojsg9mw7nh7etsu": {
+    "window_7w60ae3usakaty34": {
       "object": "node",
-      "id": "window_jojsg9mw7nh7etsu",
+      "id": "window_7w60ae3usakaty34",
       "type": "window",
       "name": "Window 4",
-      "parentId": "wall_7fsfi3dvci2n4vty",
+      "parentId": "wall_dagmpu0odhhmrftr",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -4638,7 +4584,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_7fsfi3dvci2n4vty",
+      "wallId": "wall_dagmpu0odhhmrftr",
       "width": 1.35,
       "height": 1.8,
       "constructionType": "framed",
@@ -4671,7 +4617,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "end",
-        "partnerId": "window_2alq3ij04ow0wpz9",
+        "partnerId": "window_l5jedhx7ao6qh21n",
         "post": "none"
       },
       "sill": true,
@@ -4680,12 +4626,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_2alq3ij04ow0wpz9": {
+    "window_l5jedhx7ao6qh21n": {
       "object": "node",
-      "id": "window_2alq3ij04ow0wpz9",
+      "id": "window_l5jedhx7ao6qh21n",
       "type": "window",
       "name": "Window 4",
-      "parentId": "wall_45s1e3iji4o6cgdm",
+      "parentId": "wall_zqj3gljiqhq4nht6",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -4702,7 +4648,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_45s1e3iji4o6cgdm",
+      "wallId": "wall_zqj3gljiqhq4nht6",
       "width": 1.35,
       "height": 1.8,
       "constructionType": "framed",
@@ -4735,7 +4681,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "start",
-        "partnerId": "window_jojsg9mw7nh7etsu",
+        "partnerId": "window_7w60ae3usakaty34",
         "post": "none"
       },
       "sill": true,
@@ -4744,11 +4690,11 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "separator_02ep186l2hs4v33x": {
+    "separator_7h3hzj7fw46yy75w": {
       "object": "node",
-      "id": "separator_02ep186l2hs4v33x",
+      "id": "separator_7h3hzj7fw46yy75w",
       "type": "separator",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "start": [
@@ -4760,11 +4706,11 @@
         -8.8
       ]
     },
-    "separator_2xts0xnmc243ifq1": {
+    "separator_luflsu6zfcpebd41": {
       "object": "node",
-      "id": "separator_2xts0xnmc243ifq1",
+      "id": "separator_luflsu6zfcpebd41",
       "type": "separator",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "start": [
@@ -4776,11 +4722,11 @@
         -2.4
       ]
     },
-    "separator_slzmt4td85k9sfrv": {
+    "separator_wnihp3iakd1qirt8": {
       "object": "node",
-      "id": "separator_slzmt4td85k9sfrv",
+      "id": "separator_wnihp3iakd1qirt8",
       "type": "separator",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "start": [
@@ -4792,11 +4738,11 @@
         -2.4
       ]
     },
-    "separator_trenuhhxknl92ap4": {
+    "separator_rcp7mptndytfx9qm": {
       "object": "node",
-      "id": "separator_trenuhhxknl92ap4",
+      "id": "separator_rcp7mptndytfx9qm",
       "type": "separator",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "start": [
@@ -4808,12 +4754,12 @@
         -8.8
       ]
     },
-    "zone_er9v6d5yxg8oml7r": {
+    "zone_v6fbozdagtyir443": {
       "object": "node",
-      "id": "zone_er9v6d5yxg8oml7r",
+      "id": "zone_v6fbozdagtyir443",
       "type": "zone",
       "name": "South Cross-Axis Master Cantilever Terrace",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -4841,13 +4787,13 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_7fsfi3dvci2n4vty"
+        "wall_dagmpu0odhhmrftr"
       ],
       "boundarySeparatorIds": [
-        "separator_02ep186l2hs4v33x",
-        "separator_2xts0xnmc243ifq1",
-        "separator_slzmt4td85k9sfrv",
-        "separator_trenuhhxknl92ap4"
+        "separator_7h3hzj7fw46yy75w",
+        "separator_luflsu6zfcpebd41",
+        "separator_rcp7mptndytfx9qm",
+        "separator_wnihp3iakd1qirt8"
       ],
       "seed": [
         -0.8000000000000003,
@@ -4873,13 +4819,13 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#f59e0b"
+      "color": "#06b6d4"
     },
-    "separator_iadsqf9zcfdsyjr7": {
+    "separator_njnea79ep8stzys1": {
       "object": "node",
-      "id": "separator_iadsqf9zcfdsyjr7",
+      "id": "separator_njnea79ep8stzys1",
       "type": "separator",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "start": [
@@ -4891,11 +4837,11 @@
         -1.2
       ]
     },
-    "separator_7uzmac765bjea1nq": {
+    "separator_psjtvny8fwbveu37": {
       "object": "node",
-      "id": "separator_7uzmac765bjea1nq",
+      "id": "separator_psjtvny8fwbveu37",
       "type": "separator",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "start": [
@@ -4907,11 +4853,11 @@
         4.4
       ]
     },
-    "separator_99yoa6gm1fg8q5jj": {
+    "separator_nqj5eo56ihg8bvqu": {
       "object": "node",
-      "id": "separator_99yoa6gm1fg8q5jj",
+      "id": "separator_nqj5eo56ihg8bvqu",
       "type": "separator",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "start": [
@@ -4923,12 +4869,12 @@
         -1.2
       ]
     },
-    "zone_u3s1qj3tzbyw9442": {
+    "zone_e6kqb6enqvqt100f": {
       "object": "node",
-      "id": "zone_u3s1qj3tzbyw9442",
+      "id": "zone_e6kqb6enqvqt100f",
       "type": "zone",
       "name": "West Guest Upper Cantilever Terrace",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -4952,12 +4898,12 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_fmnmgw3zf4yxsop8"
+        "wall_ho3w931stjh2jkn4"
       ],
       "boundarySeparatorIds": [
-        "separator_7uzmac765bjea1nq",
-        "separator_99yoa6gm1fg8q5jj",
-        "separator_iadsqf9zcfdsyjr7"
+        "separator_njnea79ep8stzys1",
+        "separator_nqj5eo56ihg8bvqu",
+        "separator_psjtvny8fwbveu37"
       ],
       "seed": [
         -6.499999999999999,
@@ -4983,14 +4929,14 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#a855f7"
+      "color": "#f97316"
     },
-    "procedural-item_3zkrxvzbyrr38lxo": {
+    "procedural-item_jiqdw6lskc7s7t5a": {
       "object": "node",
-      "id": "procedural-item_3zkrxvzbyrr38lxo",
+      "id": "procedural-item_jiqdw6lskc7s7t5a",
       "type": "procedural-item",
       "name": "South Terrace Perforated Concrete Trellis Canopy",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -5230,12 +5176,12 @@
       "children": [],
       "attachments": {}
     },
-    "stair_g2s8rvkb4n7php6b": {
+    "stair_zwjfb1ingbyhgh6s": {
       "object": "node",
-      "id": "stair_g2s8rvkb4n7php6b",
+      "id": "stair_zwjfb1ingbyhgh6s",
       "type": "stair",
       "name": "Upper Gallery Staircase (L2 to L3)",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -5250,8 +5196,8 @@
       ],
       "rotation": 0,
       "stairType": "straight",
-      "fromLevelId": "level_hdtduwaqa6lz5rto",
-      "toLevelId": "level_gforgy684g5f0slc",
+      "fromLevelId": "level_omnlts7tz2aollwf",
+      "toLevelId": "level_79ncc3nfpalf4s34",
       "slabOpeningMode": "destination",
       "openingOffset": 0.08,
       "width": 0.95,
@@ -5268,14 +5214,14 @@
       "railingMode": "both",
       "railingHeight": 0.92,
       "children": [
-        "sseg_2rx7t1ni9e0z1ktu"
+        "sseg_a8iglpqwylp4sswf"
       ]
     },
-    "sseg_2rx7t1ni9e0z1ktu": {
+    "sseg_a8iglpqwylp4sswf": {
       "object": "node",
-      "id": "sseg_2rx7t1ni9e0z1ktu",
+      "id": "sseg_a8iglpqwylp4sswf",
       "type": "stair-segment",
-      "parentId": "stair_g2s8rvkb4n7php6b",
+      "parentId": "stair_zwjfb1ingbyhgh6s",
       "visible": true,
       "metadata": {},
       "position": [
@@ -5293,12 +5239,12 @@
       "fillToFloor": true,
       "thickness": 0.25
     },
-    "floor-opening_0002d4ux3cfq6lo6": {
+    "floor-opening_000130chzh2be40n": {
       "object": "node",
-      "id": "floor-opening_0002d4ux3cfq6lo6",
+      "id": "floor-opening_000130chzh2be40n",
       "type": "floor-opening",
       "name": "Stair opening",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -5320,7 +5266,7 @@
         ]
       ],
       "legacyCeilingCuts": {
-        "ceiling_0vt9lhwp41ehl739": [
+        "ceiling_inu615kag5zau1od": [
           [
             [
               -1.655,
@@ -5342,18 +5288,18 @@
         ]
       },
       "source": "stair",
-      "ownerId": "stair_g2s8rvkb4n7php6b",
-      "surfaceId": "ceiling_0vt9lhwp41ehl739",
+      "ownerId": "stair_zwjfb1ingbyhgh6s",
+      "surfaceId": "ceiling_inu615kag5zau1od",
       "drawnOn": "ceiling",
       "cutsPrimary": true,
       "cutsAdjacent": false
     },
-    "procedural-item_l8px0x19yzgz0mu2": {
+    "procedural-item_bb9fuj5i9h3jc63h": {
       "object": "node",
-      "id": "procedural-item_l8px0x19yzgz0mu2",
+      "id": "procedural-item_bb9fuj5i9h3jc63h",
       "type": "procedural-item",
       "name": "Master Suite Built-In Walnut Platform Bed",
-      "parentId": "level_hdtduwaqa6lz5rto",
+      "parentId": "level_omnlts7tz2aollwf",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -5527,12 +5473,12 @@
       "children": [],
       "attachments": {}
     },
-    "procedural-item_o7d42lcyw7xflmx0": {
+    "procedural-item_vswr3kc8vw721wwb": {
       "object": "node",
-      "id": "procedural-item_o7d42lcyw7xflmx0",
+      "id": "procedural-item_vswr3kc8vw721wwb",
       "type": "procedural-item",
       "name": "Edgar Jr. Study Built-In Walnut Daybed",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "recipe": {
@@ -5725,12 +5671,12 @@
       "children": [],
       "attachments": {}
     },
-    "wall_1ew2ie292pzstyxf": {
+    "wall_ewfc55ijijidbos7": {
       "object": "node",
-      "id": "wall_1ew2ie292pzstyxf",
+      "id": "wall_ewfc55ijijidbos7",
       "type": "wall",
       "name": "Wall 15",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -5750,12 +5696,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_w5zej4txuyj0u5hm": {
+    "wall_rv2pq19xq7t4stj8": {
       "object": "node",
-      "id": "wall_w5zej4txuyj0u5hm",
+      "id": "wall_rv2pq19xq7t4stj8",
       "type": "wall",
       "name": "Wall 16",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -5775,12 +5721,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_16ileux21zhef6qw": {
+    "wall_3c189t36cv5ux1m5": {
       "object": "node",
-      "id": "wall_16ileux21zhef6qw",
+      "id": "wall_3c189t36cv5ux1m5",
       "type": "wall",
       "name": "Wall 17",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -5800,12 +5746,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "zone_4n8l797nmi4f1tqf": {
+    "zone_16tfy6b7qn0h8ded": {
       "object": "node",
-      "id": "zone_4n8l797nmi4f1tqf",
+      "id": "zone_16tfy6b7qn0h8ded",
       "type": "zone",
       "name": "Pottsville Sandstone Chimney Tower Core",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -5833,11 +5779,11 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_16ileux21zhef6qw",
-        "wall_1ew2ie292pzstyxf",
-        "wall_ej1lqnf202wqhprn",
-        "wall_virrhyz66ahpa1xi",
-        "wall_w5zej4txuyj0u5hm"
+        "wall_3c189t36cv5ux1m5",
+        "wall_ewfc55ijijidbos7",
+        "wall_rv2pq19xq7t4stj8",
+        "wall_s67t0tj83iq3ixoy",
+        "wall_wtqc92nlfdsjczc8"
       ],
       "boundarySeparatorIds": [],
       "seed": [
@@ -5863,14 +5809,14 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#10b981"
+      "color": "#a855f7"
     },
-    "ceiling_uby2ti4cfwgqvph2": {
+    "ceiling_3fgnq8om70n21n09": {
       "object": "node",
-      "id": "ceiling_uby2ti4cfwgqvph2",
+      "id": "ceiling_3fgnq8om70n21n09",
       "type": "ceiling",
       "name": "Pottsville Sandstone Chimney Tower Core Ceiling",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -5895,15 +5841,15 @@
       "holes": [],
       "holeMetadata": [],
       "boundary": "auto",
-      "zoneId": "zone_4n8l797nmi4f1tqf",
+      "zoneId": "zone_16tfy6b7qn0h8ded",
       "autoFromWalls": true
     },
-    "slab_00024z9cusjj5k89": {
+    "slab_00038ixeuszd17d9": {
       "object": "node",
-      "id": "slab_00024z9cusjj5k89",
+      "id": "slab_00038ixeuszd17d9",
       "type": "slab",
       "name": "Floor plate",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -5979,7 +5925,7 @@
       "holeMetadata": [
         {
           "source": "floor-opening",
-          "openingId": "floor-opening_0000etb7cbne1zdv"
+          "openingId": "floor-opening_0002hjk4yj4qzp38"
         }
       ],
       "elevation": 0.05,
@@ -5991,18 +5937,18 @@
       "boundary": "auto",
       "plateRole": "base",
       "zoneIds": [
-        "zone_4n8l797nmi4f1tqf",
-        "zone_ky56h49ehlky2ltj",
-        "zone_xfnxtt581vmy2lkp"
+        "zone_16tfy6b7qn0h8ded",
+        "zone_lp6zaktt3td19oxo",
+        "zone_xiecffkq2b72445z"
       ],
       "autoFromWalls": true
     },
-    "floor-opening_0000etb7cbne1zdv": {
+    "floor-opening_0002hjk4yj4qzp38": {
       "object": "node",
-      "id": "floor-opening_0000etb7cbne1zdv",
+      "id": "floor-opening_0002hjk4yj4qzp38",
       "type": "floor-opening",
       "name": "Stair opening",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -6024,7 +5970,7 @@
         ]
       ],
       "legacyPlateCuts": {
-        "slab_00024z9cusjj5k89": [
+        "slab_00038ixeuszd17d9": [
           [
             [
               -1.655,
@@ -6046,24 +5992,24 @@
         ]
       },
       "source": "stair",
-      "ownerId": "stair_g2s8rvkb4n7php6b",
-      "surfaceId": "slab_00024z9cusjj5k89",
+      "ownerId": "stair_zwjfb1ingbyhgh6s",
+      "surfaceId": "slab_00038ixeuszd17d9",
       "drawnOn": "floor",
       "cutsPrimary": true,
       "cutsAdjacent": false
     },
-    "wall_weu5n4fx1tlkj462": {
+    "wall_9vcoinnjp5y318aa": {
       "object": "node",
-      "id": "wall_weu5n4fx1tlkj462",
+      "id": "wall_9vcoinnjp5y318aa",
       "type": "wall",
       "name": "Wall 18",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [
-        "door_97zi7oi9rduz87ty",
-        "window_o2nhmh6q3mbtjb5l",
-        "window_0zki6d2m86uivy4f"
+        "door_lf3ijmrm3szmbmdw",
+        "window_k624nd0ltl5dxjx0",
+        "window_77y5ijpha8hn37rk"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -6081,17 +6027,17 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_q7jrnm3ljugrq236": {
+    "wall_cultsnpzit9ohwpg": {
       "object": "node",
-      "id": "wall_q7jrnm3ljugrq236",
+      "id": "wall_cultsnpzit9ohwpg",
       "type": "wall",
       "name": "Wall 19",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [
-        "window_jnswreoqccc83807",
-        "window_o5o69v0ic5tky1w8"
+        "window_e06wqcj0ltcc3p4o",
+        "window_eeihxcxp3nny30aj"
       ],
       "slots": {
         "a": "library:preset-cream",
@@ -6109,12 +6055,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_6utgo4f2y9ypdhw5": {
+    "wall_8lu06s9fpfrsp337": {
       "object": "node",
-      "id": "wall_6utgo4f2y9ypdhw5",
+      "id": "wall_8lu06s9fpfrsp337",
       "type": "wall",
       "name": "Wall 20",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -6134,12 +6080,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_virrhyz66ahpa1xi": {
+    "wall_s67t0tj83iq3ixoy": {
       "object": "node",
-      "id": "wall_virrhyz66ahpa1xi",
+      "id": "wall_s67t0tj83iq3ixoy",
       "type": "wall",
       "name": "Wall 14",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -6159,12 +6105,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "wall_ej1lqnf202wqhprn": {
+    "wall_wtqc92nlfdsjczc8": {
       "object": "node",
-      "id": "wall_ej1lqnf202wqhprn",
+      "id": "wall_wtqc92nlfdsjczc8",
       "type": "wall",
       "name": "Wall 14",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -6184,12 +6130,12 @@
       "frontSide": "interior",
       "backSide": "interior"
     },
-    "wall_0paltebjky42lff1": {
+    "wall_uupfy6euxtp7gez0": {
       "object": "node",
-      "id": "wall_0paltebjky42lff1",
+      "id": "wall_uupfy6euxtp7gez0",
       "type": "wall",
       "name": "Wall 21",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -6209,12 +6155,12 @@
       "frontSide": "interior",
       "backSide": "exterior"
     },
-    "zone_xfnxtt581vmy2lkp": {
+    "zone_lp6zaktt3td19oxo": {
       "object": "node",
-      "id": "zone_xfnxtt581vmy2lkp",
+      "id": "zone_lp6zaktt3td19oxo",
       "type": "zone",
       "name": "Edgar Jr. Third-Floor Study & Gallery",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -6242,11 +6188,11 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_0paltebjky42lff1",
-        "wall_6utgo4f2y9ypdhw5",
-        "wall_ej1lqnf202wqhprn",
-        "wall_q7jrnm3ljugrq236",
-        "wall_weu5n4fx1tlkj462"
+        "wall_8lu06s9fpfrsp337",
+        "wall_9vcoinnjp5y318aa",
+        "wall_cultsnpzit9ohwpg",
+        "wall_uupfy6euxtp7gez0",
+        "wall_wtqc92nlfdsjczc8"
       ],
       "boundarySeparatorIds": [],
       "seed": [
@@ -6274,12 +6220,12 @@
       "clearDimensionPolicy": "none",
       "color": "#3b82f6"
     },
-    "door_97zi7oi9rduz87ty": {
+    "door_lf3ijmrm3szmbmdw": {
       "object": "node",
-      "id": "door_97zi7oi9rduz87ty",
+      "id": "door_lf3ijmrm3szmbmdw",
       "type": "door",
       "name": "Door 1",
-      "parentId": "wall_weu5n4fx1tlkj462",
+      "parentId": "wall_9vcoinnjp5y318aa",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -6298,7 +6244,7 @@
       ],
       "side": "back",
       "floorThresholdVersion": 1,
-      "wallId": "wall_weu5n4fx1tlkj462",
+      "wallId": "wall_9vcoinnjp5y318aa",
       "width": 1,
       "height": 2.1,
       "constructionType": "framed",
@@ -6363,12 +6309,12 @@
       "panicBarRods": false,
       "panicBarHeight": 1
     },
-    "window_o2nhmh6q3mbtjb5l": {
+    "window_k624nd0ltl5dxjx0": {
       "object": "node",
-      "id": "window_o2nhmh6q3mbtjb5l",
+      "id": "window_k624nd0ltl5dxjx0",
       "type": "window",
       "name": "Window 1",
-      "parentId": "wall_weu5n4fx1tlkj462",
+      "parentId": "wall_9vcoinnjp5y318aa",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -6385,7 +6331,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_weu5n4fx1tlkj462",
+      "wallId": "wall_9vcoinnjp5y318aa",
       "width": 1.3,
       "height": 1.65,
       "constructionType": "framed",
@@ -6425,12 +6371,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_jnswreoqccc83807": {
+    "window_e06wqcj0ltcc3p4o": {
       "object": "node",
-      "id": "window_jnswreoqccc83807",
+      "id": "window_e06wqcj0ltcc3p4o",
       "type": "window",
       "name": "Window 2",
-      "parentId": "wall_q7jrnm3ljugrq236",
+      "parentId": "wall_cultsnpzit9ohwpg",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -6447,7 +6393,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_q7jrnm3ljugrq236",
+      "wallId": "wall_cultsnpzit9ohwpg",
       "width": 1.5,
       "height": 1.65,
       "constructionType": "framed",
@@ -6487,12 +6433,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "ceiling_fzkq2bepsslury7j": {
+    "ceiling_3gic6gkjy0r6n671": {
       "object": "node",
-      "id": "ceiling_fzkq2bepsslury7j",
+      "id": "ceiling_3gic6gkjy0r6n671",
       "type": "ceiling",
       "name": "Edgar Jr. Third-Floor Study & Gallery Ceiling",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "children": [],
@@ -6525,15 +6471,15 @@
       "holes": [],
       "holeMetadata": [],
       "boundary": "auto",
-      "zoneId": "zone_xfnxtt581vmy2lkp",
+      "zoneId": "zone_lp6zaktt3td19oxo",
       "autoFromWalls": true
     },
-    "window_0zki6d2m86uivy4f": {
+    "window_77y5ijpha8hn37rk": {
       "object": "node",
-      "id": "window_0zki6d2m86uivy4f",
+      "id": "window_77y5ijpha8hn37rk",
       "type": "window",
       "name": "Window 3",
-      "parentId": "wall_weu5n4fx1tlkj462",
+      "parentId": "wall_9vcoinnjp5y318aa",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -6550,7 +6496,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_weu5n4fx1tlkj462",
+      "wallId": "wall_9vcoinnjp5y318aa",
       "width": 1.15,
       "height": 1.65,
       "constructionType": "framed",
@@ -6583,7 +6529,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "end",
-        "partnerId": "window_o5o69v0ic5tky1w8",
+        "partnerId": "window_eeihxcxp3nny30aj",
         "post": "none"
       },
       "sill": true,
@@ -6592,12 +6538,12 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "window_o5o69v0ic5tky1w8": {
+    "window_eeihxcxp3nny30aj": {
       "object": "node",
-      "id": "window_o5o69v0ic5tky1w8",
+      "id": "window_eeihxcxp3nny30aj",
       "type": "window",
       "name": "Window 3",
-      "parentId": "wall_q7jrnm3ljugrq236",
+      "parentId": "wall_cultsnpzit9ohwpg",
       "visible": true,
       "metadata": {},
       "slots": {
@@ -6614,7 +6560,7 @@
         0
       ],
       "floorThresholdVersion": 1,
-      "wallId": "wall_q7jrnm3ljugrq236",
+      "wallId": "wall_cultsnpzit9ohwpg",
       "width": 1.15,
       "height": 1.65,
       "constructionType": "framed",
@@ -6647,7 +6593,7 @@
       "rowDividerThickness": 0.03,
       "corner": {
         "end": "start",
-        "partnerId": "window_0zki6d2m86uivy4f",
+        "partnerId": "window_77y5ijpha8hn37rk",
         "post": "none"
       },
       "sill": true,
@@ -6656,11 +6602,11 @@
       "casingFaceA": true,
       "casingFaceB": true
     },
-    "separator_5uydemg07pirttq7": {
+    "separator_aat7hpprjvclmtqq": {
       "object": "node",
-      "id": "separator_5uydemg07pirttq7",
+      "id": "separator_aat7hpprjvclmtqq",
       "type": "separator",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "start": [
@@ -6672,11 +6618,11 @@
         -4.6
       ]
     },
-    "separator_1276prg9fg4olswg": {
+    "separator_xeabd79m4vtmen10": {
       "object": "node",
-      "id": "separator_1276prg9fg4olswg",
+      "id": "separator_xeabd79m4vtmen10",
       "type": "separator",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "start": [
@@ -6688,11 +6634,11 @@
         -1.7999999999999998
       ]
     },
-    "separator_19pjg7fcfpmykmdz": {
+    "separator_ekgoogklgp7o68ji": {
       "object": "node",
-      "id": "separator_19pjg7fcfpmykmdz",
+      "id": "separator_ekgoogklgp7o68ji",
       "type": "separator",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "start": [
@@ -6704,12 +6650,12 @@
         -4.6
       ]
     },
-    "zone_ky56h49ehlky2ltj": {
+    "zone_xiecffkq2b72445z": {
       "object": "node",
-      "id": "zone_ky56h49ehlky2ltj",
+      "id": "zone_xiecffkq2b72445z",
       "type": "zone",
       "name": "Upper Waterfall Observation Cantilever Balcony",
-      "parentId": "level_gforgy684g5f0slc",
+      "parentId": "level_79ncc3nfpalf4s34",
       "visible": true,
       "metadata": {},
       "polygon": [
@@ -6733,12 +6679,12 @@
       "holes": [],
       "autoFromWalls": true,
       "boundaryWallIds": [
-        "wall_weu5n4fx1tlkj462"
+        "wall_9vcoinnjp5y318aa"
       ],
       "boundarySeparatorIds": [
-        "separator_1276prg9fg4olswg",
-        "separator_19pjg7fcfpmykmdz",
-        "separator_5uydemg07pirttq7"
+        "separator_aat7hpprjvclmtqq",
+        "separator_ekgoogklgp7o68ji",
+        "separator_xeabd79m4vtmen10"
       ],
       "seed": [
         0.6,
@@ -6764,31 +6710,31 @@
       "ceilingHeight": 2.7,
       "occupancy": "",
       "clearDimensionPolicy": "none",
-      "color": "#10b981"
+      "color": "#84cc16"
     },
-    "level_ramppfrtq7h9l97l": {
+    "level_ya4bfyivbd4mhr07": {
       "object": "node",
-      "id": "level_ramppfrtq7h9l97l",
+      "id": "level_ya4bfyivbd4mhr07",
       "type": "level",
       "name": "Roof",
-      "parentId": "building_d7ek6km8bnd1kkdu",
+      "parentId": "building_c1014w5kcwq9605s",
       "visible": true,
       "metadata": {
         "role": "roof"
       },
       "children": [
-        "roof_u80js9q25jn8jual"
+        "roof_o62h95dxie2ydrfe"
       ],
       "level": 3,
       "baseElevation": 0,
       "height": 0.2
     },
-    "roof_u80js9q25jn8jual": {
+    "roof_o62h95dxie2ydrfe": {
       "object": "node",
-      "id": "roof_u80js9q25jn8jual",
+      "id": "roof_o62h95dxie2ydrfe",
       "type": "roof",
       "name": "Cantilevered Buff-Ochre Flat Concrete Roof Slab",
-      "parentId": "level_ramppfrtq7h9l97l",
+      "parentId": "level_ya4bfyivbd4mhr07",
       "visible": true,
       "metadata": {},
       "topMaterialPreset": "library:preset-cream",
@@ -6802,16 +6748,16 @@
         "kind": "walls"
       },
       "children": [
-        "rseg_rzj77o65kl62qcw1",
-        "rseg_raw44zpnds64f9kf",
-        "rseg_vqz5f6t5ngqmepsk"
+        "rseg_5inddlrsqve6ps8i",
+        "rseg_4z3eyyrmm819s5r1",
+        "rseg_g6ot4b52dkgxs5il"
       ]
     },
-    "rseg_rzj77o65kl62qcw1": {
+    "rseg_5inddlrsqve6ps8i": {
       "object": "node",
-      "id": "rseg_rzj77o65kl62qcw1",
+      "id": "rseg_5inddlrsqve6ps8i",
       "type": "roof-segment",
-      "parentId": "roof_u80js9q25jn8jual",
+      "parentId": "roof_o62h95dxie2ydrfe",
       "visible": true,
       "metadata": {},
       "position": [
@@ -6862,11 +6808,11 @@
       "dutchTopRakeThickness": 0.21,
       "children": []
     },
-    "rseg_raw44zpnds64f9kf": {
+    "rseg_4z3eyyrmm819s5r1": {
       "object": "node",
-      "id": "rseg_raw44zpnds64f9kf",
+      "id": "rseg_4z3eyyrmm819s5r1",
       "type": "roof-segment",
-      "parentId": "roof_u80js9q25jn8jual",
+      "parentId": "roof_o62h95dxie2ydrfe",
       "visible": true,
       "metadata": {},
       "position": [
@@ -6917,11 +6863,11 @@
       "dutchTopRakeThickness": 0.21,
       "children": []
     },
-    "rseg_vqz5f6t5ngqmepsk": {
+    "rseg_g6ot4b52dkgxs5il": {
       "object": "node",
-      "id": "rseg_vqz5f6t5ngqmepsk",
+      "id": "rseg_g6ot4b52dkgxs5il",
       "type": "roof-segment",
-      "parentId": "roof_u80js9q25jn8jual",
+      "parentId": "roof_o62h95dxie2ydrfe",
       "visible": true,
       "metadata": {},
       "position": [
@@ -6974,7 +6920,7 @@
     }
   },
   "rootNodeIds": [
-    "site_dsfjjlgkva3atysb"
+    "site_rgslx1evl5i6dhpr"
   ],
   "collections": {},
   "materials": {}

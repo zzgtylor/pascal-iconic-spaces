@@ -740,11 +740,6 @@ async function main() {
       post: 'none',
     })
 
-    await run('cut_floor_opening', {
-      levelId: level1Id,
-      rect: { x: 3.2, z: -1.1, width: 1.35, depth: 2.5 },
-    })
-
     const l1WestTerrace = await run('create_room', {
       levelId: level1Id,
       name: 'West Living Cantilever Terrace',
@@ -800,7 +795,7 @@ async function main() {
       design: hearthBoulderAndKettleDesign,
       hostId: level1Id,
       position: [-0.8, 0, 1.15],
-      rotation: 0,
+      rotation: Math.PI,
       name: 'Protruding Bear Run Hearth Boulder & Swinging Kettle',
     })
 
@@ -1103,9 +1098,9 @@ async function main() {
       nodeTypeCounts: typeCounts,
       levels: [
         { code: 'L0', id: level0Id, elevationM: -3.4, heightM: 3.4, titleZh: '溪流瀑布与悬挑斜撑层', titleEn: 'Bear Run Waterfall & Bolster Piers' },
-        { code: 'L1', id: level1Id, elevationM: 0.0, heightM: 3.1, titleZh: '起居大厅、原生岩石壁炉与东西悬挑露台', titleEn: 'Great Room, Boulder Hearth & East-West Cantilevers' },
-        { code: 'L2', id: level2Id, elevationM: 3.1, heightM: 2.85, titleZh: '主卧套房与南向十字交错大悬挑', titleEn: 'Master Suite & South Cross-Axis Cantilever' },
-        { code: 'L3', id: level3Id, elevationM: 5.95, heightM: 2.75, titleZh: '三层书房长廊与砂岩壁炉塔楼', titleEn: 'Study Gallery & Sandstone Chimney Tower' },
+        { code: 'L1', id: level1Id, elevationM: 0.0, heightM: 3.0, titleZh: '起居大厅、原生岩石壁炉与东西悬挑露台', titleEn: 'Great Room, Boulder Hearth & East-West Cantilevers' },
+        { code: 'L2', id: level2Id, elevationM: 3.0, heightM: 2.85, titleZh: '主卧套房与南向十字交错大悬挑', titleEn: 'Master Suite & South Cross-Axis Cantilever' },
+        { code: 'L3', id: level3Id, elevationM: 5.85, heightM: 2.75, titleZh: '三层书房长廊与砂岩壁炉塔楼', titleEn: 'Study Gallery & Sandstone Chimney Tower' },
       ],
       verifyScene: {
         hasIssues: Boolean(verifyRes?.hasIssues),

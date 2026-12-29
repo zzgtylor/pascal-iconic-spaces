@@ -217,7 +217,7 @@ function isPointInsidePolygon(px: number, pz: number, polygon: Array<[number, nu
 
   const floorOpeningsByLevel = new Map<ParsedLevelInfo['code'], Array<Array<[number, number]>>>()
   for (const node of allNodes) {
-    if (node.type === 'floor-opening' && node.drawnOn === 'floor' && node.source === 'stair') {
+    if (node.type === 'floor-opening' && node.drawnOn === 'floor') {
       const lvl = findNodeLevel(node)
       const poly = Array.isArray(node.polygon)
         ? (node.polygon as Array<[number, number]>)
