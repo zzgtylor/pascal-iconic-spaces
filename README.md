@@ -1,6 +1,6 @@
 # Iconic architecture and cinema spaces in 3D
 
-Live interactive WebGL application: [https://zzgtylor.github.io/pascal-iconic-spaces/](https://zzgtylor.github.io/pascal-iconic-spaces/)
+Live interactive WebGL application: [https://zzgtylor.github.io/pascal-iconic-spaces/](https://zzgtylor.github.io/pascal-iconic-spaces/) | [Pascal Max Native 3D Cloud Viewer](https://editor.pascal.app/s/pvg_uLP_CnL3DrpO6g0zmoyyW26WDEthLGSR2Pym97z2o_g)
 
 You can explore famous architectural landmarks and cinema interiors in a zero-login 3D browser viewer. An autonomous coding agent authors each episode through `@pascal-app/cli` MCP tool calls, generates camera-aligned seasonal renders, and assembles a 24-second 1080p short film through ChatCut Desktop MCP.
 
