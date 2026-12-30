@@ -4,8 +4,8 @@ export const AUTHOR_CONTACTS = {
   xHandle: '@ZzgTylor',
   xUrl: 'https://x.com/ZzgTylor',
   email: 'fiee973939@gmail.com',
-  phoneDisplay: '+1 (646) 801-5872',
-  whatsappUrl: 'https://wa.me/16468015872',
+  phoneDisplay: '+1 (448) 442-6128',
+  whatsappUrl: 'https://wa.me/14484426128',
   githubProfileUrl: 'https://github.com/zzgtylor',
 } as const
 

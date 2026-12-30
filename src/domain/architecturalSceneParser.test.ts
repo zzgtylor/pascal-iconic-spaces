@@ -71,6 +71,6 @@ describe('Iconic Architecture & Cinema Spaces · EP01 Fallingwater Domain', () =
     expect(FALLINGWATER_AI_RENDERS).toHaveLength(4)
     expect(AUTHOR_CONTACTS.email).toBe('fiee973939@gmail.com')
     expect(AUTHOR_CONTACTS.xHandle).toBe('@ZzgTylor')
-    expect(AUTHOR_CONTACTS.whatsappUrl).toContain('16468015872')
+    expect(AUTHOR_CONTACTS.whatsappUrl).toContain('14484426128')
   })
 })

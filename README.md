@@ -72,7 +72,7 @@ Built by Tylor (`@ZzgTylor`). Reach out for custom 3D spatial web showcases, arc
 
 - X: [https://x.com/ZzgTylor](https://x.com/ZzgTylor)
 - Email: [fiee973939@gmail.com](mailto:fiee973939@gmail.com)
-- Phone and WhatsApp: [+1 (646) 801-5872](https://wa.me/16468015872)
+- Phone and WhatsApp: [+1 (448) 442-6128](https://wa.me/14484426128)
 - GitHub: [https://github.com/zzgtylor](https://github.com/zzgtylor)
 
 ## License
